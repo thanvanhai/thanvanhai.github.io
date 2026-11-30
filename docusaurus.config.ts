@@ -241,7 +241,7 @@ const config: Config = {
             },
             {
               label: 'Email',
-              href: 'mailto:thanvanhai@example.com',
+              href: 'mailto:thanvanhai1021988@gmail.com',
             },
             {
               label: 'Facebook',
