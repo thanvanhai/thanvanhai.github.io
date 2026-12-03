@@ -37,7 +37,13 @@ Blog này là nơi mình ghi lại và chia sẻ những kiến thức, kinh ngh
 ### [TKG Taekwang](https://tkg.taekwang.com/vt/company/overview.do)
 **02/2026 — Hiện tại**
 
-Triển khai và phát triển hệ thống **Oracle ERP** cho tập đoàn: tùy biến nghiệp vụ, xử lý dữ liệu và hỗ trợ vận hành sản xuất, quản trị doanh nghiệp quy mô lớn.
+Phát triển trên hệ thống lõi **Oracle ERP** của tập đoàn, song song xây dựng các công cụ hỗ trợ vận hành sản xuất kết nối trực tiếp với dữ liệu ERP. Phân tích yêu cầu nghiệp vụ từ các phòng ban rồi trực tiếp triển khai thành tính năng chạy thực tế.
+
+- **Oracle ERP** — hệ thống lõi: tùy biến nghiệp vụ, xử lý và đối chiếu dữ liệu, hỗ trợ vận hành sản xuất và quản trị doanh nghiệp
+- **MES & máy scan barcode** — xây dựng luồng quét mã vạch tại xưởng cho hệ thống MES, ghi nhận dữ liệu sản xuất theo thời gian thực và đẩy ngược về Oracle ERP
+- **C# / WinForms** — phát triển công cụ desktop hỗ trợ vận hành, đọc và xử lý dữ liệu từ Oracle ERP theo nhu cầu đặc thù của nhà máy
+- **Java** — phát triển ứng dụng web nền tảng hỗ trợ vận hành, xây dựng và mở rộng chức năng nghiệp vụ, đồng bộ dữ liệu với Oracle ERP
+- **Nghiệp vụ ↔ Kỹ thuật** — trực tiếp làm việc với các phòng ban để chuyển yêu cầu thành giải pháp, và tự tay viết code nên kiểm soát được từ thiết kế đến khi vận hành
 
 ### [DNTU - Trường Đại học Công nghệ Đồng Nai](https://dntu.edu.vn/)
 **05/2025 — 01/2026**
