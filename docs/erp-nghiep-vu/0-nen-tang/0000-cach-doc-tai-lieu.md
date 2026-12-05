@@ -79,7 +79,7 @@ Nếu bạn đang gặp một vấn đề cụ thể, đi thẳng tới bài tư
 | Tình huống | Xem bài |
 |---|---|
 | Hệ thống đề xuất mua hoặc làm một thứ mà không hiểu vì sao | [Kế hoạch: MRP, nổ BOM & nhu cầu ròng](../2-ke-hoach/2000-mrp-no-bom-nhu-cau-rong.md) |
-| Đề xuất mua quá nhiều, quá ít hoặc sai thời điểm | [Kế hoạch: Thông số kế hoạch](../2-ke-hoach/4000-thong-so-ke-hoach.md) |
+| Đề xuất mua quá nhiều, quá ít hoặc sai thời điểm | [Kế hoạch: Thông số kế hoạch](../2-ke-hoach/1000-thong-so-ke-hoach.md) |
 | Hàng về kho rồi mà hóa đơn chưa về thì ghi thế nào? | [Kế toán: Hạch toán & tài khoản trung gian](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md) |
 | Hóa đơn lệch giá hoặc lệch số lượng so với đơn mua | [Mua hàng: Đối soát hóa đơn & 3-Way Match](../3-mua-hang/2020-doi-soat-hoa-don-va-3-way-match.md) |
 | Hàng đã về cổng nhưng chưa dùng được, đang chờ kiểm chất lượng | [Mua hàng: Nhận hàng & kiểm tra chất lượng](../3-mua-hang/2010-nhan-hang-va-kiem-qc.md) |
