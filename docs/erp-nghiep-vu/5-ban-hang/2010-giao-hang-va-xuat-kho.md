@@ -66,8 +66,8 @@ Ba điểm phải chốt với kế toán trước khi go-live:
 ## 4. Điểm chạm & rủi ro
 
 - **Đơn và giữ hàng trước khi giao**: [Tiếp nhận đơn & ATP](./2000-tiep-nhan-don-va-atp.md)
-- **Cơ chế ghi giao dịch xuất kho** (bài gốc): [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
-- **Cấu trúc bin và vị trí nhặt hàng**: [Cấu trúc kho & vị trí](../1-kho/1000-cau-truc-kho-va-vi-tri.md)
+- **Cơ chế ghi giao dịch xuất kho** (bài gốc): [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- **Cấu trúc bin và vị trí nhặt hàng**: [Cấu trúc kho & vị trí](../2-kho/1000-cau-truc-kho-va-vi-tri.md)
 - **Xuất hóa đơn theo số thực giao**: [AR - Xuất hóa đơn & hạn mức tín dụng](../6-ke-toan/cong-no/2010-ar-xuat-hoa-don-va-han-muc-tin-dung.md)
 - **Khách trả hàng sau khi giao**: [RMA & đổi trả](./2020-rma-va-doi-tra.md)
 
@@ -230,7 +230,7 @@ ORDER BY Days_Waiting DESC;
 - [Tổng quan Bán hàng](./0000-tong-quan-o2c.md)
 - [Tiếp nhận đơn & ATP](./2000-tiep-nhan-don-va-atp.md)
 - [RMA & đổi trả](./2020-rma-va-doi-tra.md)
-- [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
 - [AR - Xuất hóa đơn & hạn mức tín dụng](../6-ke-toan/cong-no/2010-ar-xuat-hoa-don-va-han-muc-tin-dung.md)
 
 <div align="center" style={{color: 'var(--ifm-color-primary)'}}>

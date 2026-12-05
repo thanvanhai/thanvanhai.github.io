@@ -88,8 +88,8 @@ Chọn cách nào cũng được, nhưng phải **nhất quán** và phải là 
 ## 4. Điểm chạm & rủi ro
 
 - **Tài khoản trung gian và chênh lệch**: [Hạch toán & tài khoản trung gian](../../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md)
-- **Định giá và báo cáo kho**: [Định giá & báo cáo kho](../../1-kho/3010-dinh-gia-va-bao-cao-kho.md)
-- **Giao dịch xuất kho sinh giá vốn**: [Giao dịch nhập, xuất & chuyển](../../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- **Định giá và báo cáo kho**: [Định giá & báo cáo kho](../../2-kho/3010-dinh-gia-va-bao-cao-kho.md)
+- **Giao dịch xuất kho sinh giá vốn**: [Giao dịch nhập, xuất & chuyển](../../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
 - **Chênh lệch giá thành sản xuất**: [Giá thành sản xuất](../../4-san-xuat/2020-gia-thanh-san-xuat.md)
 - **Đóng kỳ và đối soát tồn kho**: [Đóng kỳ & đối soát sổ phụ](./2010-dong-ky-va-doi-soat-so-phu.md)
 
@@ -292,7 +292,7 @@ flowchart TD
 ### 3. Điểm giao thoa & Tham chiếu chéo (Cross-linking) sang các phân hệ khác
 
 * **Tham chiếu tờ khai hải quan:** Kế toán giá thành thực hiện phân bổ dựa trên thông tin tờ khai hải quan và điều kiện thương mại quốc tế (Incoterms) khai báo trên chứng từ nhập khẩu.
-* **Điều chỉnh giá trị kho:** Sau khi hoàn thành phân bổ thực tế, giá trị hàng trong kho được cập nhật và tính lại đơn giá bình quân; xem [6000 Định giá & báo cáo kho](../../1-kho/3010-dinh-gia-va-bao-cao-kho.md).
+* **Điều chỉnh giá trị kho:** Sau khi hoàn thành phân bổ thực tế, giá trị hàng trong kho được cập nhật và tính lại đơn giá bình quân; xem [6000 Định giá & báo cáo kho](../../2-kho/3010-dinh-gia-va-bao-cao-kho.md).
 * **Tính toán giá thành sản phẩm:** Đơn giá nguyên vật liệu sau khi đã phân bổ đủ chi phí thu mua là căn cứ để tính chi phí sản xuất; xem [8000 Giá thành sản xuất](../../4-san-xuat/2020-gia-thanh-san-xuat.md).
 
 ---
@@ -435,7 +435,7 @@ Nếu đội ngũ đang tự xây dựng (In-house) mô-đun Giá thành kế to
 
 - [Tổng quan Kế toán](../../6-ke-toan/index.mdx)
 - [Hạch toán & tài khoản trung gian](../../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md)
-- [Định giá & báo cáo kho](../../1-kho/3010-dinh-gia-va-bao-cao-kho.md)
+- [Định giá & báo cáo kho](../../2-kho/3010-dinh-gia-va-bao-cao-kho.md)
 - [Giá thành sản xuất](../../4-san-xuat/2020-gia-thanh-san-xuat.md)
 - [Đóng kỳ & đối soát sổ phụ](./2010-dong-ky-va-doi-soat-so-phu.md)
 

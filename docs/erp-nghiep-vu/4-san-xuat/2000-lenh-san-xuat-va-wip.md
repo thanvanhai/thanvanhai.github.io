@@ -80,7 +80,7 @@ Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../6-ke-to
 
 ## 4. Điểm chạm & rủi ro
 
-- **Giao dịch kho do lệnh sinh ra**: [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- **Giao dịch kho do lệnh sinh ra**: [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
 - **Định mức vật tư dùng để cấp phát**: [BOM & định mức](./1010-bom-va-dinh-muc.md)
 - **Định mức giờ và công đoạn**: [Routing & công đoạn](./1020-routing-va-cong-doan.md)
 - **Phiên bản sản xuất chọn khi tạo lệnh**: [Phiên bản sản xuất & quy mô lô](./1030-phien-ban-san-xuat-va-lo.md)
@@ -269,7 +269,7 @@ ORDER BY j.JobNum;
 - [Gia công ngoài](./2010-gia-cong-ngoai.md)
 - [Giá thành sản xuất](./2020-gia-thanh-san-xuat.md)
 - [BOM & định mức](./1010-bom-va-dinh-muc.md)
-- [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
 
 <div align="center" style={{color: 'var(--ifm-color-primary)'}}>
   <strong>Chúc các bạn thành công và vui vẻ!</strong>

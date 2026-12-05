@@ -65,7 +65,7 @@ Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../6-ke-to
 
 ## 4. Điểm chạm & rủi ro
 
-- **Cơ chế giữ hàng và ATP** (bài gốc): [Giữ hàng, phân bổ & ATP](../1-kho/2010-giu-hang-phan-bo-va-atp.md)
+- **Cơ chế giữ hàng và ATP** (bài gốc): [Giữ hàng, phân bổ & ATP](../2-kho/2010-giu-hang-phan-bo-va-atp.md)
 - **Hạn mức tín dụng và khóa đơn**: [Danh mục & chính sách bán](./1000-danh-muc-va-chinh-sach-ban.md)
 - **Kiểm tra tín dụng và ATP khi nhận đơn**: [Tiếp nhận đơn & ATP](./2000-tiep-nhan-don-va-atp.md)
 - **Thời điểm ghi doanh thu theo điều kiện giao**: [Giao hàng & xuất kho](./2010-giao-hang-va-xuat-kho.md)
@@ -222,7 +222,7 @@ ORDER BY Days_Held DESC;
 - [Danh mục & chính sách bán](./1000-danh-muc-va-chinh-sach-ban.md)
 - [Tiếp nhận đơn & ATP](./2000-tiep-nhan-don-va-atp.md)
 - [Giao hàng & xuất kho](./2010-giao-hang-va-xuat-kho.md)
-- [Giữ hàng, phân bổ & ATP](../1-kho/2010-giu-hang-phan-bo-va-atp.md)
+- [Giữ hàng, phân bổ & ATP](../2-kho/2010-giu-hang-phan-bo-va-atp.md)
 
 <div align="center" style={{color: 'var(--ifm-color-primary)'}}>
   <strong>Chúc các bạn thành công và vui vẻ!</strong>

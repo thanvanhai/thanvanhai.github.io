@@ -65,8 +65,8 @@ Bài này **không định nghĩa lại tài khoản** — bản đồ duy nhấ
 
 ## 4. Điểm chạm & rủi ro
 
-- **Cơ chế sinh giao dịch kho và giao dịch ảo**: [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
-- **Tồn kho theo chủ sở hữu (ký gửi)**: [Cấu trúc kho & vị trí](../1-kho/1000-cau-truc-kho-va-vi-tri.md)
+- **Cơ chế sinh giao dịch kho và giao dịch ảo**: [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- **Tồn kho theo chủ sở hữu (ký gửi)**: [Cấu trúc kho & vị trí](../2-kho/1000-cau-truc-kho-va-vi-tri.md)
 - **Liên kết PO cho drop-ship và back-to-back**: [Mô hình mua đặc thù](../3-mua-hang/2030-mo-hinh-mua-dac-thu.md)
 - **Công nợ hai đầu drop-ship**: [AR - Nguyên lý & tài khoản](../6-ke-toan/cong-no/2000-ar-nguyen-ly-va-tai-khoan.md)
 - **Tỷ giá và chênh lệch tỷ giá**: [Đối trừ công nợ, netting & đa tiền tệ](../6-ke-toan/cong-no/3000-cong-no-doi-tru-netting-va-tien-te.md)
@@ -222,7 +222,7 @@ ORDER BY od.ShipDate;
 - [Tổng quan Bán hàng](./0000-tong-quan-o2c.md)
 - [Giao hàng & xuất kho](./2010-giao-hang-va-xuat-kho.md)
 - [Mô hình mua đặc thù](../3-mua-hang/2030-mo-hinh-mua-dac-thu.md)
-- [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
 - [Đối trừ công nợ, netting & đa tiền tệ](../6-ke-toan/cong-no/3000-cong-no-doi-tru-netting-va-tien-te.md)
 
 <div align="center" style={{color: 'var(--ifm-color-primary)'}}>

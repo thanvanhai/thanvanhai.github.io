@@ -68,7 +68,7 @@ Bản đồ tài khoản doanh thu, thuế và giá vốn ở [AR - Nguyên lý 
 ## 4. Điểm chạm & rủi ro
 
 - **Hạn mức và khóa đơn**: [Danh mục & chính sách bán](./1000-danh-muc-va-chinh-sach-ban.md)
-- **Cơ chế tính ATP và giữ hàng** (bài gốc): [Giữ hàng, phân bổ & ATP](../1-kho/2010-giu-hang-phan-bo-va-atp.md)
+- **Cơ chế tính ATP và giữ hàng** (bài gốc): [Giữ hàng, phân bổ & ATP](../2-kho/2010-giu-hang-phan-bo-va-atp.md)
 - **Xuất kho theo đơn**: [Giao hàng & xuất kho](./2010-giao-hang-va-xuat-kho.md)
 - **Ngày hoàn thành lệnh sản xuất**: [Lệnh sản xuất & WIP](../4-san-xuat/2000-lenh-san-xuat-va-wip.md)
 - **Ngày giao của đơn mua**: [Đơn mua hàng](../3-mua-hang/2000-don-mua-hang.md)
@@ -248,7 +248,7 @@ ORDER BY Days_Late DESC;
 - [Tổng quan Bán hàng](./0000-tong-quan-o2c.md)
 - [Danh mục & chính sách bán](./1000-danh-muc-va-chinh-sach-ban.md)
 - [Giao hàng & xuất kho](./2010-giao-hang-va-xuat-kho.md)
-- [Giữ hàng, phân bổ & ATP](../1-kho/2010-giu-hang-phan-bo-va-atp.md)
+- [Giữ hàng, phân bổ & ATP](../2-kho/2010-giu-hang-phan-bo-va-atp.md)
 - [Lệnh sản xuất & WIP](../4-san-xuat/2000-lenh-san-xuat-va-wip.md)
 
 <div align="center" style={{color: 'var(--ifm-color-primary)'}}>

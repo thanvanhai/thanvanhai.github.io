@@ -71,7 +71,7 @@ Nguyên tắc: **không ai được làm hai vai trò trên cùng một chứng 
 
 ## Mua hàng liên quan gì tới các phần khác
 
-- **Kho** ghi nhận số lượng thực nhận và giữ hàng: [Nhận hàng & kiểm tra chất lượng](./2010-nhan-hang-va-kiem-qc.md), [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- **Kho** ghi nhận số lượng thực nhận và giữ hàng: [Nhận hàng & kiểm tra chất lượng](./2010-nhan-hang-va-kiem-qc.md), [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
 - **Công nợ** nhận hóa đơn đã khớp và thực hiện trả tiền: [AP - Nguyên lý & tài khoản](../6-ke-toan/cong-no/1000-ap-nguyen-ly-va-tai-khoan.md)
 - **Kế toán chung** nhận bút toán tăng tài sản và tài khoản trung gian: [Hạch toán & tài khoản trung gian](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md)
 - **Sản xuất** tạo nhu cầu mua từ MRP và nhận nguyên liệu qua kho: [Lệnh sản xuất & WIP](../4-san-xuat/2000-lenh-san-xuat-va-wip.md)

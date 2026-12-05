@@ -72,7 +72,7 @@ $$\text{Giá trị nhập về} = \text{Giá trị vật tư gửi đi} + \text{
 
 - **Công đoạn gia công ngoài trong routing**: [Routing & công đoạn](./1020-routing-va-cong-doan.md)
 - **Lệnh sản xuất sinh yêu cầu mua**: [Lệnh sản xuất & WIP](./2000-lenh-san-xuat-va-wip.md)
-- **Giao dịch xuất và nhập kho**: [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- **Giao dịch xuất và nhập kho**: [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
 - **PO dịch vụ và đối soát hóa đơn**: [Mô hình mua đặc thù](../3-mua-hang/2030-mo-hinh-mua-dac-thu.md)
 - **Giá trị nhập vào giá thành**: [Giá thành sản xuất](./2020-gia-thanh-san-xuat.md)
 

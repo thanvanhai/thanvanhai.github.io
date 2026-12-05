@@ -70,8 +70,8 @@ Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../6-ke-to
 
 - **Dùng giá và hạn mức khi tạo đơn**: [Đơn mua hàng](./2000-don-mua-hang.md)
 - **Nguồn cung tự động từ MRP**: [Lệnh sản xuất & WIP](../4-san-xuat/2000-lenh-san-xuat-va-wip.md)
-- **Nhu cầu tự động từ tồn kho**: [Item Master & thuộc tính kho](../1-kho/1010-item-master-va-thuoc-tinh-kho.md)
-- **Chuyển kho nội bộ thay vì mua**: [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- **Nhu cầu tự động từ tồn kho**: [Item Master & thuộc tính kho](../2-kho/1010-item-master-va-thuoc-tinh-kho.md)
+- **Chuyển kho nội bộ thay vì mua**: [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
 - **Kiểm soát phân quyền dữ liệu nền**: [Kiểm soát nội bộ & phân tách nhiệm vụ](../0-nen-tang/2010-kiem-soat-noi-bo-va-phan-tach-nhiem-vu.md)
 
 **Rủi ro chính:**

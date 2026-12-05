@@ -34,8 +34,7 @@ Blog này là nơi mình ghi lại và chia sẻ những kiến thức, kinh ngh
 
 ## 💼 Kinh nghiệm làm việc
 
-### [TKG Taekwang](https://tkg.taekwang.com/vt/company/overview.do)
-**02/2026 — Hiện tại**
+### [TKG Taekwang](https://tkg.taekwang.com/vt/company/overview.do) · 02/2026 — Hiện tại
 
 Phát triển trên hệ thống lõi **Oracle ERP** của tập đoàn, song song xây dựng các công cụ hỗ trợ vận hành sản xuất kết nối trực tiếp với dữ liệu ERP. Phân tích yêu cầu nghiệp vụ từ các phòng ban rồi trực tiếp triển khai thành tính năng chạy thực tế.
 
@@ -45,8 +44,7 @@ Phát triển trên hệ thống lõi **Oracle ERP** của tập đoàn, song so
 - **Java** — phát triển ứng dụng web nền tảng hỗ trợ vận hành, xây dựng và mở rộng chức năng nghiệp vụ, đồng bộ dữ liệu với Oracle ERP
 - **Nghiệp vụ ↔ Kỹ thuật** — trực tiếp làm việc với các phòng ban để chuyển yêu cầu thành giải pháp, và tự tay viết code nên kiểm soát được từ thiết kế đến khi vận hành
 
-### [DNTU - Trường Đại học Công nghệ Đồng Nai](https://dntu.edu.vn/)
-**05/2025 — 01/2026**
+### [DNTU - Trường Đại học Công nghệ Đồng Nai](https://dntu.edu.vn/) · 05/2025 — 01/2026
 
 Xây dựng hệ thống quản lý nội bộ bằng **PHP/Laravel**, bao gồm:
 
@@ -62,8 +60,7 @@ Xen giữa các công ty trên, mình có thời gian tiếp cận và nắm v�
 - **Bravo ERP** — database, customization, quy trình nghiệp vụ
 - **Oracle Forms/Reports & PowerBuilder**
 
-### [PATC - Catthai Corp](https://catthaicorp.com/)
-**05/2021 — 11/2023**
+### [PATC - Catthai Corp](https://catthaicorp.com/) · 05/2021 — 11/2023
 
 Làm chủ toàn diện hệ sinh thái **Epicor ERP** — từ tầng dữ liệu đến tùy biến nghiệp vụ:
 
@@ -73,8 +70,7 @@ Làm chủ toàn diện hệ sinh thái **Epicor ERP** — từ tầng dữ li�
 - **Tích hợp** — REST API, kết nối Epicor với hệ thống bên ngoài
 - **Phân hệ nghiệp vụ** — triển khai đầy đủ Production, Materials Management, BOM/Routing, Inventory, Costing
 
-### [PSC - Pyramid Software and Consulting](https://psctelecom.com.vn/)
-**05/2015 — 03/2021**
+### [PSC - Pyramid Software and Consulting](https://psctelecom.com.vn/) · 05/2015 — 03/2021
 
 Nắm vững toàn diện từ **code, nghiệp vụ đến database**, phát triển giải pháp ERP trên nền **C#**, chuyên sâu về **phân hệ Tài chính** cho các đơn vị công lập và một số khách hàng ngoài công lập, với các công nghệ:
 

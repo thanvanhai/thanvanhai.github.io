@@ -70,7 +70,7 @@ Nguyên tắc: **người chạy MRP không tự duyệt PO**, và người nh�
 
 ## Kế hoạch liên quan gì tới các phần khác
 
-- **Kho** cung cấp tồn hiện có và hàng đang giữ để MRP trừ vào nhu cầu: [Giữ hàng, phân bổ & ATP](../1-kho/2010-giu-hang-phan-bo-va-atp.md)
+- **Kho** cung cấp tồn hiện có và hàng đang giữ để MRP trừ vào nhu cầu: [Giữ hàng, phân bổ & ATP](../2-kho/2010-giu-hang-phan-bo-va-atp.md)
 - **Bán hàng** cung cấp nhu cầu độc lập (SO, dự báo): [Tiếp nhận đơn & ATP](../5-ban-hang/2000-tiep-nhan-don-va-atp.md)
 - **Mua hàng** nhận đề xuất mua, chuyển thành PO; PO mở là hàng đang về: [Tổng quan Mua hàng](../3-mua-hang/0000-tong-quan-p2p.md)
 - **Sản xuất** cung cấp BOM, routing, lead time và nhận đề xuất làm lệnh sản xuất: [Tổng quan Sản xuất](../4-san-xuat/0000-tong-quan-san-xuat.md)

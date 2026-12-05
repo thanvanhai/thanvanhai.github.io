@@ -60,8 +60,8 @@ Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../6-ke-to
 
 ## 4. Điểm chạm & rủi ro
 
-- **Thuộc tính UOM gốc của mã hàng**: [Item Master & thuộc tính kho](../1-kho/1010-item-master-va-thuoc-tinh-kho.md)
-- **Giao dịch kho dùng UOM gốc**: [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- **Thuộc tính UOM gốc của mã hàng**: [Item Master & thuộc tính kho](../2-kho/1010-item-master-va-thuoc-tinh-kho.md)
+- **Giao dịch kho dùng UOM gốc**: [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
 - **Lệch UOM khi mua**: [Bẫy thực chiến mua hàng](../3-mua-hang/9000-bay-mua-hang.md)
 - **Lệch UOM giữa BOM và Item Master**: [Bẫy thực chiến sản xuất](../4-san-xuat/9000-bay-san-xuat.md)
 - **Giá vốn và định giá**: [Giá vốn & định giá tồn kho](../6-ke-toan/ke-toan-tong-hop/1010-gia-von-va-dinh-gia-ton-kho.md)

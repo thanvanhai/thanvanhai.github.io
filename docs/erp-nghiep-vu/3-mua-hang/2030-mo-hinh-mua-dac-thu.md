@@ -82,8 +82,8 @@ Bài này **không định nghĩa lại tài khoản** — bản đồ duy nhấ
 ## 4. Điểm chạm & rủi ro
 
 - **Gia công ngoài từ góc sản xuất**: [Gia công ngoài](../4-san-xuat/2010-gia-cong-ngoai.md)
-- **Giao dịch kho (kể cả giao dịch ảo)**: [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
-- **Tồn kho theo chủ sở hữu**: [Cấu trúc kho & vị trí](../1-kho/1000-cau-truc-kho-va-vi-tri.md)
+- **Giao dịch kho (kể cả giao dịch ảo)**: [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- **Tồn kho theo chủ sở hữu**: [Cấu trúc kho & vị trí](../2-kho/1000-cau-truc-kho-va-vi-tri.md)
 - **Công nợ AP và AR hai đầu drop-ship**: [AP - Nguyên lý & tài khoản](../6-ke-toan/cong-no/1000-ap-nguyen-ly-va-tai-khoan.md)
 - **Chi phí thu mua phân bổ vào giá trị hàng**: [Giá vốn & định giá tồn kho](../6-ke-toan/ke-toan-tong-hop/1010-gia-von-va-dinh-gia-ton-kho.md)
 - **Tỷ giá và chênh lệch tỷ giá**: [Đối trừ công nợ, netting & đa tiền tệ](../6-ke-toan/cong-no/3000-cong-no-doi-tru-netting-va-tien-te.md)
@@ -214,7 +214,7 @@ GROUP BY ph.PO_No, ph.Vendor_ID;
 
 - [Tổng quan Mua hàng](./0000-tong-quan-p2p.md)
 - [Gia công ngoài](../4-san-xuat/2010-gia-cong-ngoai.md)
-- [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
 - [Giá vốn & định giá tồn kho](../6-ke-toan/ke-toan-tong-hop/1010-gia-von-va-dinh-gia-ton-kho.md)
 - [Mô hình bán đặc thù](../5-ban-hang/2030-mo-hinh-ban-dac-thu.md)
 

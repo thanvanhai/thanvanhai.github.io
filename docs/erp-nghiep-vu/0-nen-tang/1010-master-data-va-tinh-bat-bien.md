@@ -68,7 +68,7 @@ Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../6-ke-to
 
 ## 4. Điểm chạm & rủi ro
 
-- **Thuộc tính kho chi tiết của mặt hàng**: [Item Master & thuộc tính kho](../1-kho/1010-item-master-va-thuoc-tinh-kho.md)
+- **Thuộc tính kho chi tiết của mặt hàng**: [Item Master & thuộc tính kho](../2-kho/1010-item-master-va-thuoc-tinh-kho.md)
 - **Đơn vị tính và quy đổi**: [Nguyên lý quy đổi UOM](./3020-nguyen-ly-quy-doi-uom.md)
 - **Hồ sơ nhà cung cấp**: [Danh mục & hợp đồng mua](../3-mua-hang/1010-danh-muc-va-hop-dong-mua.md)
 - **Hồ sơ khách hàng**: [Danh mục & chính sách bán](../5-ban-hang/1000-danh-muc-va-chinh-sach-ban.md)
@@ -206,7 +206,7 @@ GROUP  BY p.PartNum, p.IUM, pt.UM;
 - [Cách đọc tài liệu](./0000-cach-doc-tai-lieu.md)
 - [Nguyên lý quy đổi UOM](./3020-nguyen-ly-quy-doi-uom.md)
 - [Kiểm soát nội bộ & phân tách nhiệm vụ](./2010-kiem-soat-noi-bo-va-phan-tach-nhiem-vu.md)
-- [Item Master & thuộc tính kho](../1-kho/1010-item-master-va-thuoc-tinh-kho.md)
+- [Item Master & thuộc tính kho](../2-kho/1010-item-master-va-thuoc-tinh-kho.md)
 - [Hạch toán & tài khoản trung gian](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md)
 
 <div align="center" style={{color: 'var(--ifm-color-primary)'}}>

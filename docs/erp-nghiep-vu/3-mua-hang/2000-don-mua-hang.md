@@ -73,7 +73,7 @@ Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../6-ke-to
 - **Nguồn giá và hạn mức hợp đồng**: [Danh mục & hợp đồng mua](./1010-danh-muc-va-hop-dong-mua.md)
 - **Nhận hàng theo shipment**: [Nhận hàng & kiểm tra chất lượng](./2010-nhan-hang-va-kiem-qc.md)
 - **Khớp lệnh hóa đơn**: [Đối soát hóa đơn & 3-Way Match](./2020-doi-soat-hoa-don-va-3-way-match.md)
-- **Ghi giao dịch nhận vào kho**: [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- **Ghi giao dịch nhận vào kho**: [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
 - **Ma trận phê duyệt và SoD**: [Kiểm soát nội bộ & phân tách nhiệm vụ](../0-nen-tang/2010-kiem-soat-noi-bo-va-phan-tach-nhiem-vu.md)
 
 **Rủi ro chính:**
@@ -241,7 +241,7 @@ ORDER BY Days_Open DESC;
 - [Danh mục & hợp đồng mua](./1010-danh-muc-va-hop-dong-mua.md)
 - [Nhận hàng & kiểm tra chất lượng](./2010-nhan-hang-va-kiem-qc.md)
 - [Đối soát hóa đơn & 3-Way Match](./2020-doi-soat-hoa-don-va-3-way-match.md)
-- [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
 
 <div align="center" style={{color: 'var(--ifm-color-primary)'}}>
   <strong>Chúc các bạn thành công và vui vẻ!</strong>

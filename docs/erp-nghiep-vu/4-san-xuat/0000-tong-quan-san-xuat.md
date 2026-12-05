@@ -100,7 +100,7 @@ Nguyên tắc: **kỹ thuật sản xuất chỉ được sửa qua quy trình t
 
 ## Sản xuất liên quan gì tới các phần khác
 
-- **Kho** cấp nguyên vật liệu và nhận thành phẩm: [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- **Kho** cấp nguyên vật liệu và nhận thành phẩm: [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
 - **Mua hàng** cung cấp nguyên vật liệu theo nhu cầu MRP: [Đơn mua hàng](../3-mua-hang/2000-don-mua-hang.md)
 - **Bán hàng** tạo nhu cầu sản xuất theo đơn và đọc ngày hoàn thành: [Tiếp nhận đơn & ATP](../5-ban-hang/2000-tiep-nhan-don-va-atp.md)
 - **Kế toán** nhận chi phí WIP và hạch toán giá vốn: [Giá vốn & định giá tồn kho](../6-ke-toan/ke-toan-tong-hop/1010-gia-von-va-dinh-gia-ton-kho.md)

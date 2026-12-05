@@ -76,7 +76,7 @@ Bản đồ tài khoản và nguyên tắc tất toán ở [Hạch toán & tài 
 
 - **Chuyển yêu cầu thành đơn mua**: [Đơn mua hàng](./2000-don-mua-hang.md)
 - **Giá và nhà cung cấp đã thỏa thuận** — nguồn để giải phóng thay vì mời thầu lại: [Danh mục & hợp đồng mua](./1010-danh-muc-va-hop-dong-mua.md)
-- **Nhu cầu tự động từ tồn kho**: [Item Master & thuộc tính kho](../1-kho/1010-item-master-va-thuoc-tinh-kho.md)
+- **Nhu cầu tự động từ tồn kho**: [Item Master & thuộc tính kho](../2-kho/1010-item-master-va-thuoc-tinh-kho.md)
 - **Nhu cầu tự động từ sản xuất**: [Lệnh sản xuất & WIP](../4-san-xuat/2000-lenh-san-xuat-va-wip.md)
 - **Kiểm soát ngân sách và phê duyệt**: [Kiểm soát nội bộ & phân tách nhiệm vụ](../0-nen-tang/2010-kiem-soat-noi-bo-va-phan-tach-nhiem-vu.md)
 

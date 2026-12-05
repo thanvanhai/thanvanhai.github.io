@@ -69,8 +69,8 @@ Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../6-ke-to
 ## 4. Điểm chạm & rủi ro
 
 - **Dùng BOM khi tạo lệnh sản xuất**: [Lệnh sản xuất & WIP](./2000-lenh-san-xuat-va-wip.md)
-- **Cấp phát và trừ kho theo công đoạn**: [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
-- **Đơn vị tính gốc của mã hàng**: [Item Master & thuộc tính kho](../1-kho/1010-item-master-va-thuoc-tinh-kho.md)
+- **Cấp phát và trừ kho theo công đoạn**: [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- **Đơn vị tính gốc của mã hàng**: [Item Master & thuộc tính kho](../2-kho/1010-item-master-va-thuoc-tinh-kho.md)
 - **Thay đổi BOM theo quy trình ECO**: [Thay đổi kỹ thuật & ECO](./1040-thay-doi-ky-thuat-va-eco.md)
 - **Phiên bản BOM dùng cho sản xuất**: [Phiên bản sản xuất & quy mô lô](./1030-phien-ban-san-xuat-va-lo.md)
 

@@ -57,7 +57,7 @@ Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../6-ke-to
 ## 4. Điểm chạm & rủi ro
 
 - **Chứng từ và đối soát**: [Chứng từ & nguyên lý đối soát](./2000-chung-tu-va-nguyen-ly-doi-soat.md)
-- **Giao dịch kho và loại chuyển động**: [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- **Giao dịch kho và loại chuyển động**: [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
 - **Kiểm soát nội bộ**: [Kiểm soát nội bộ & phân tách nhiệm vụ](./2010-kiem-soat-noi-bo-va-phan-tach-nhiem-vu.md)
 
 **Rủi ro chính:**
@@ -93,7 +93,7 @@ Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../6-ke-to
 | `ADJUSTMENT` | `ADJUSTMENT` ↔ bin | Có, sau khi duyệt |
 | `REVERSAL` | chiều ngược của giao dịch gốc | Đảo bút toán gốc |
 
-Chi tiết ở [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md).
+Chi tiết ở [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md).
 
 ### C. Cờ kiểm soát
 

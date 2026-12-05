@@ -76,7 +76,7 @@ flowchart TD
 
 | Bước | Mua hàng (PO) | Kho & QC | Kế toán (AP/GL) |
 |---|---|---|---|
-| Phát sinh khoản trung gian | Cung cấp giá PO | ✅ ghi giao dịch nhập kho chính thức ([Kho 3000](../../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)); QC quyết định hàng đạt hay loại | ✅ nhận bút toán tự động từ sổ phụ kho |
+| Phát sinh khoản trung gian | Cung cấp giá PO | ✅ ghi giao dịch nhập kho chính thức ([Kho 3000](../../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)); QC quyết định hàng đạt hay loại | ✅ nhận bút toán tự động từ sổ phụ kho |
 | Khớp và tất toán | ✅ duyệt sai lệch giá, lượng | Cung cấp số lượng đã nhận, đã nhập kho | ✅ chạy matching, ghi công nợ |
 | Xử lý chênh lệch giá | Đàm phán lại với NCC | — | ✅ ghi PPV/IPV, phân bổ cuối kỳ, không để trung gian treo |
 | Hóa đơn trước hàng | ✅ theo dõi giao hàng, xác nhận hàng đang vận chuyển | — | ✅ ghi hàng đi đường, theo dõi tuổi |
@@ -108,10 +108,10 @@ flowchart TD
 | 7 | Trả hàng NCC **trước** khi có hóa đơn | Nợ **trung gian** — Có **tồn kho** | | Giảm khoản nhận chưa hóa đơn |
 | 8 | Trả hàng NCC **sau** khi hóa đơn đã khớp | Nợ **phải trả người bán** — Có **tồn kho** và đảo **thuế**, đảo chênh lệch giá nếu có | | Cách đảo thuế phụ thuộc hình thức chứng từ (NCC xuất hóa đơn điều chỉnh/giảm, hay bên mua lập chứng từ trả hàng theo quy định). **Không hard-code**: ghi theo chứng từ thực tế và đã được kế toán trưởng/chuyên gia thuế xác nhận cho từng trường hợp |
 | 9 | Dịch vụ đã nghiệm thu, chưa hóa đơn | Nợ **chi phí** (hoặc tài sản) — Có **chi phí phải trả** | 335 | Đảo khi có hóa đơn, rồi ghi như hóa đơn thường |
-| 10 | Chuyển kho giữa hai pháp nhân, hoặc khác tài khoản tồn kho | Nợ **tồn kho bên nhận** (hoặc phải thu / phải trả nội bộ) — Có **tồn kho bên chuyển** | | Chỉ phát sinh khi đổi pháp nhân hoặc đổi tài khoản; xem [Kho 3000](../../1-kho/2000-giao-dich-nhap-xuat-chuyen.md) |
+| 10 | Chuyển kho giữa hai pháp nhân, hoặc khác tài khoản tồn kho | Nợ **tồn kho bên nhận** (hoặc phải thu / phải trả nội bộ) — Có **tồn kho bên chuyển** | | Chỉ phát sinh khi đổi pháp nhân hoặc đổi tài khoản; xem [Kho 3000](../../2-kho/2000-giao-dich-nhap-xuat-chuyen.md) |
 | 11 | Chuyển kho có hàng đang vận chuyển | Nợ **hàng chuyển đang đi đường** — Có **tồn kho bên chuyển**; khi nhận: Nợ **tồn kho bên nhận** — Có **hàng chuyển đang đi đường** | | Hàng đi đường nội bộ, khác hàng mua đang đi đường |
-| 12 | Drop-ship (không qua kho) | Không có bút toán tồn kho. Trung gian và giá vốn ghi theo luồng nghiệp vụ mua và bán | | Giao dịch kho ảo, xem [Kho 3000](../../1-kho/2000-giao-dich-nhap-xuat-chuyen.md) |
-| 13 | Điều chỉnh kiểm kê | Thiếu: Nợ **thiếu chờ xử lý** — Có **tồn kho**. Thừa: Nợ **tồn kho** — Có **thừa chờ xử lý** | | Sau duyệt; xử lý khoản chờ theo [5000](./2010-dong-ky-va-doi-soat-so-phu.md) và [Kho 5000](../../1-kho/3000-kiem-ke-va-dieu-chinh.md) |
+| 12 | Drop-ship (không qua kho) | Không có bút toán tồn kho. Trung gian và giá vốn ghi theo luồng nghiệp vụ mua và bán | | Giao dịch kho ảo, xem [Kho 3000](../../2-kho/2000-giao-dich-nhap-xuat-chuyen.md) |
+| 13 | Điều chỉnh kiểm kê | Thiếu: Nợ **thiếu chờ xử lý** — Có **tồn kho**. Thừa: Nợ **tồn kho** — Có **thừa chờ xử lý** | | Sau duyệt; xử lý khoản chờ theo [5000](./2010-dong-ky-va-doi-soat-so-phu.md) và [Kho 5000](../../2-kho/3000-kiem-ke-va-dieu-chinh.md) |
 | 14 | Nhập kho, **ước tính chi phí mua hàng** (cước, bốc dỡ, bảo hiểm, thuế nhập khẩu phải nộp...) | Nợ **tồn kho** — Có **trung gian chi phí mua hàng** theo số ước tính | | Chỉ áp dụng khi doanh nghiệp chọn ghi ước tính; xem mục F |
 | 15 | Hóa đơn chi phí mua hàng về | Nợ **trung gian chi phí mua hàng** (đúng bằng số ước tính) + Nợ **thuế** — Có **phải trả NCC dịch vụ**; phần lệch (nhiều hoặc ít hơn ước tính): Nợ/Có **tồn kho** (hoặc **giá vốn** nếu hàng đã xuất) | | Không có ước tính trước: ghi thẳng Nợ **tồn kho/giá vốn** theo quy tắc phân bổ. Giá tiêu chuẩn: phần lệch ghi tài khoản chênh lệch chi phí mua, phân bổ cuối kỳ |
 | 16 | Tất toán trung gian chi phí mua hàng treo (không còn hóa đơn nào sẽ về) | Nợ/Có **trung gian chi phí mua hàng** — Có/Nợ **tồn kho / giá vốn** (hoặc chi phí) | | Phải có chứng từ, lý do, người duyệt (mục E) |
@@ -212,7 +212,7 @@ Sau hóa đơn cước, số dư trung gian chi phí mua hàng của lô này v�
 - Cơ cấu tổ chức, pháp nhân, sổ cái → [Nền tảng 1000 Tổ chức & pháp nhân](../../0-nen-tang/1000-to-chuc-va-phap-nhan.md).
 - Sinh bút toán nhận hàng và hai cấu hình ghi nhận → [4000 Nhận hàng & kiểm tra chất lượng](../../3-mua-hang/2010-nhan-hang-va-kiem-qc.md).
 - Khớp lệnh và tất toán → [5000 Đối soát hóa đơn & 3-Way Match](../../3-mua-hang/2020-doi-soat-hoa-don-va-3-way-match.md).
-- Giao dịch kho sinh bút toán (chuyển kho, drop-ship, điều chỉnh) → [Kho 3000](../../1-kho/2000-giao-dich-nhap-xuat-chuyen.md).
+- Giao dịch kho sinh bút toán (chuyển kho, drop-ship, điều chỉnh) → [Kho 3000](../../2-kho/2000-giao-dich-nhap-xuat-chuyen.md).
 - Phân bổ chênh lệch giá và chi phí mua hàng về tồn kho và giá vốn → [2000 Giá vốn & định giá tồn kho](./1010-gia-von-va-dinh-gia-ton-kho.md).
 - Đối chiếu số dư trung gian cuối kỳ → [5000 Đóng kỳ & đối soát sổ phụ](./2010-dong-ky-va-doi-soat-so-phu.md).
 - **Rủi ro chính:** (1) không chốt rõ khoản nhận chưa hóa đơn nằm ở phải trả người bán hay phải trả khác, dẫn tới đối chiếu NCC lệch; (2) gộp hai chiều lệch pha (hàng trước hóa đơn, hóa đơn trước hàng) vào một tài khoản; (3) để PPV/IPV treo thành chi phí vĩnh viễn thay vì phân bổ; (4) tất toán gộp theo NCC làm mất truy vết; (5) cấu hình ghi nhận khi nhận / khi nhập kho không thống nhất giữa các kho; (6) dùng số hiệu cũ mà chưa đối chiếu hệ thống tài khoản hiện hành; (7) trung gian chi phí mua hàng treo vĩnh viễn; (8) ghi thuế đầu vào khi hóa đơn xuất sớm mà chưa đủ điều kiện khấu trừ; (9) bù trừ số dư Nợ - Có khi lập báo cáo.
@@ -345,7 +345,7 @@ WHERE i.Qty_Invoiced - ISNULL(r.Qty_Net, 0) > 0;
 
 - [4000 - Nhận hàng & kiểm tra chất lượng](../../3-mua-hang/2010-nhan-hang-va-kiem-qc.md)
 - [5000 - Đối soát hóa đơn & 3-Way Match](../../3-mua-hang/2020-doi-soat-hoa-don-va-3-way-match.md)
-- [Kho 3000 - Giao dịch nhập, xuất & chuyển kho](../../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- [Kho 3000 - Giao dịch nhập, xuất & chuyển kho](../../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
 - [AP 1000 - Nguyên lý & tài khoản](../../6-ke-toan/cong-no/1000-ap-nguyen-ly-va-tai-khoan.md)
 - [2000 - Giá vốn & định giá tồn kho](./1010-gia-von-va-dinh-gia-ton-kho.md)
 - [5000 - Đóng kỳ & đối soát sổ phụ](./2010-dong-ky-va-doi-soat-so-phu.md)

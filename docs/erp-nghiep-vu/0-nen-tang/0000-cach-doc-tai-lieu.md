@@ -27,8 +27,8 @@ Xương sống là **5 quy trình nối tiếp** (Kế hoạch → Mua hàng →
 | Khối | Loại | Trả lời câu hỏi | Bắt đầu từ |
 |---|---|---|---|
 | 0. Nền tảng | Nền | Pháp nhân, dữ liệu gốc, chứng từ, kiểm soát nội bộ, thuật ngữ và quy đổi đơn vị | Phần bên dưới |
-| 1. Kho | Nền | Hàng nằm ở đâu, tồn thay đổi vì sự kiện gì, bán được bao nhiêu, đáng giá bao nhiêu | [Tổng quan Kho](../1-kho/0000-tong-quan-kho.md) |
-| 2. Kế hoạch | Quy trình | Cần mua gì, làm gì, bao nhiêu, khi nào; vì sao hệ thống đề xuất như vậy | [MRP: nổ BOM & nhu cầu ròng](../2-ke-hoach/2000-mrp-no-bom-nhu-cau-rong.md) |
+| 1. Kế hoạch | Quy trình | Cần mua gì, làm gì, bao nhiêu, khi nào; vì sao hệ thống đề xuất như vậy | [MRP: nổ BOM & nhu cầu ròng](../1-ke-hoach/2000-mrp-no-bom-nhu-cau-rong.md) |
+| 2. Kho | Nền | Hàng nằm ở đâu, tồn thay đổi vì sự kiện gì, bán được bao nhiêu, đáng giá bao nhiêu | [Tổng quan Kho](../2-kho/0000-tong-quan-kho.md) |
 | 3. Mua hàng | Quy trình | Từ đơn mua tới nhận hàng, kiểm chất lượng và đối soát hóa đơn | [Nhận hàng & kiểm tra chất lượng](../3-mua-hang/2010-nhan-hang-va-kiem-qc.md) |
 | 4. Sản xuất | Quy trình, *chỉ DN sản xuất* | Cấp liệu, lệnh sản xuất, WIP và giá thành | [Lệnh sản xuất & WIP](../4-san-xuat/2000-lenh-san-xuat-va-wip.md) |
 | 5. Bán hàng | Quy trình | Từ tiếp nhận đơn, ATP tới giao hàng và các mô hình bán đặc thù | [Tiếp nhận đơn & ATP](../5-ban-hang/2000-tiep-nhan-don-va-atp.md) |
@@ -42,7 +42,7 @@ Xương sống là **5 quy trình nối tiếp** (Kế hoạch → Mua hàng →
 | BA | Toàn bộ trừ phần triển khai tham chiếu | Luồng vận hành, Hạch toán, Điểm chạm |
 | Kế toán | Hạch toán, Điểm chạm & rủi ro | Phần đối chiếu sổ phụ với sổ cái |
 | Lập trình viên | Triển khai tham chiếu, Bẫy thực chiến | Mô hình dữ liệu, ràng buộc và truy vấn kiểm soát |
-| Thu mua / hoạch định | Khối 2 Kế hoạch, khối 3 Mua hàng | Nhu cầu ròng, lead time, đề xuất mua |
+| Thu mua / hoạch định | Khối 1 Kế hoạch, khối 3 Mua hàng | Nhu cầu ròng, lead time, đề xuất mua |
 
 ## Khối Nền tảng gồm ba nhóm
 
@@ -78,16 +78,16 @@ Nếu bạn đang gặp một vấn đề cụ thể, đi thẳng tới bài tư
 
 | Tình huống | Xem bài |
 |---|---|
-| Hệ thống đề xuất mua hoặc làm một thứ mà không hiểu vì sao | [Kế hoạch: MRP, nổ BOM & nhu cầu ròng](../2-ke-hoach/2000-mrp-no-bom-nhu-cau-rong.md) |
-| Đề xuất mua quá nhiều, quá ít hoặc sai thời điểm | [Kế hoạch: Thông số kế hoạch](../2-ke-hoach/1000-thong-so-ke-hoach.md) |
+| Hệ thống đề xuất mua hoặc làm một thứ mà không hiểu vì sao | [Kế hoạch: MRP, nổ BOM & nhu cầu ròng](../1-ke-hoach/2000-mrp-no-bom-nhu-cau-rong.md) |
+| Đề xuất mua quá nhiều, quá ít hoặc sai thời điểm | [Kế hoạch: Thông số kế hoạch](../1-ke-hoach/1000-thong-so-ke-hoach.md) |
 | Hàng về kho rồi mà hóa đơn chưa về thì ghi thế nào? | [Kế toán: Hạch toán & tài khoản trung gian](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md) |
 | Hóa đơn lệch giá hoặc lệch số lượng so với đơn mua | [Mua hàng: Đối soát hóa đơn & 3-Way Match](../3-mua-hang/2020-doi-soat-hoa-don-va-3-way-match.md) |
 | Hàng đã về cổng nhưng chưa dùng được, đang chờ kiểm chất lượng | [Mua hàng: Nhận hàng & kiểm tra chất lượng](../3-mua-hang/2010-nhan-hang-va-kiem-qc.md) |
-| Báo cáo tồn kho lệch so với thực tế | [Kho: Kiểm kê & điều chỉnh](../1-kho/3000-kiem-ke-va-dieu-chinh.md) |
-| Tồn kho bị âm | [Kho: Kiểm kê & điều chỉnh](../1-kho/3000-kiem-ke-va-dieu-chinh.md), mục Chính sách âm kho |
-| Còn hàng trong kho nhưng hệ thống báo hết, hoặc bán quá số hàng đang có | [Kho: Giữ hàng, phân bổ & ATP](../1-kho/2010-giu-hang-phan-bo-va-atp.md) |
-| Muốn sửa số tồn kho cho đúng | [Kho: Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md) |
-| Tồn kho đúng số lượng nhưng lệch tiền so với sổ cái | [Kho: Định giá & báo cáo kho](../1-kho/3010-dinh-gia-va-bao-cao-kho.md) |
+| Báo cáo tồn kho lệch so với thực tế | [Kho: Kiểm kê & điều chỉnh](../2-kho/3000-kiem-ke-va-dieu-chinh.md) |
+| Tồn kho bị âm | [Kho: Kiểm kê & điều chỉnh](../2-kho/3000-kiem-ke-va-dieu-chinh.md), mục Chính sách âm kho |
+| Còn hàng trong kho nhưng hệ thống báo hết, hoặc bán quá số hàng đang có | [Kho: Giữ hàng, phân bổ & ATP](../2-kho/2010-giu-hang-phan-bo-va-atp.md) |
+| Muốn sửa số tồn kho cho đúng | [Kho: Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md) |
+| Tồn kho đúng số lượng nhưng lệch tiền so với sổ cái | [Kho: Định giá & báo cáo kho](../2-kho/3010-dinh-gia-va-bao-cao-kho.md) |
 | Báo cáo số liệu sai dù hệ thống lưu đúng | [Nền tảng: Nguyên lý quy đổi đơn vị tính (UOM)](./3020-nguyen-ly-quy-doi-uom.md) |
 | Bán hàng cho khách nhưng hàng giao thẳng từ nhà cung cấp | [Bán hàng: Mô hình bán đặc thù](../5-ban-hang/2030-mo-hinh-ban-dac-thu.md) |
 | Chi phí sản xuất không khớp giá thành | [Sản xuất: Giá thành sản xuất](../4-san-xuat/2020-gia-thanh-san-xuat.md) |
@@ -113,7 +113,7 @@ Nếu bạn đang gặp một vấn đề cụ thể, đi thẳng tới bài tư
 
 ## Khi gặp một khái niệm quen
 
-Mỗi khái niệm được giải thích đầy đủ ở một bài; khi nó xuất hiện ở bài khác, bạn sẽ thấy một đường dẫn về bài đó. Muốn hiểu sâu, hãy theo đường dẫn thay vì đoán. Ví dụ: cơ chế ghi giao dịch kho nằm ở [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md); các bài Mua hàng, Bán hàng, Sản xuất chỉ mô tả sự kiện dẫn tới giao dịch đó.
+Mỗi khái niệm được giải thích đầy đủ ở một bài; khi nó xuất hiện ở bài khác, bạn sẽ thấy một đường dẫn về bài đó. Muốn hiểu sâu, hãy theo đường dẫn thay vì đoán. Ví dụ: cơ chế ghi giao dịch kho nằm ở [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md); các bài Mua hàng, Bán hàng, Sản xuất chỉ mô tả sự kiện dẫn tới giao dịch đó.
 
 <div align="center" style={{color: 'var(--ifm-color-primary)'}}>
   <strong>Chúc các bạn thành công và vui vẻ!</strong>

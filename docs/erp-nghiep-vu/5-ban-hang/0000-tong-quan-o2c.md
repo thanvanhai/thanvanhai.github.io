@@ -72,7 +72,7 @@ Nguyên tắc cốt lõi: **người bán không được tự tăng hạn mức
 
 ## Bán hàng liên quan gì tới các phần khác
 
-- **Kho** giữ hàng, trừ tồn và ghi giao dịch xuất: [Giữ hàng, phân bổ & ATP](../1-kho/2010-giu-hang-phan-bo-va-atp.md), [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- **Kho** giữ hàng, trừ tồn và ghi giao dịch xuất: [Giữ hàng, phân bổ & ATP](../2-kho/2010-giu-hang-phan-bo-va-atp.md), [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
 - **Công nợ** nhận hóa đơn đã xuất và thực hiện thu tiền: [AR - Nguyên lý & tài khoản](../6-ke-toan/cong-no/2000-ar-nguyen-ly-va-tai-khoan.md)
 - **Kế toán chung** nhận bút toán doanh thu và giá vốn: [Hạch toán & tài khoản trung gian](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md)
 - **Sản xuất** cung cấp thành phẩm cho kho trước khi bán: [Lệnh sản xuất & WIP](../4-san-xuat/2000-lenh-san-xuat-va-wip.md)

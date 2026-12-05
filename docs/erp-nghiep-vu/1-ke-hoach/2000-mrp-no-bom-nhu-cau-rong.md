@@ -162,7 +162,7 @@ Dù không có bút toán, hậu quả tài chính của MRP rất thật. Đề
 
 ## 4. Điểm chạm & rủi ro
 
-- **Tồn hiện có và hàng đang giữ**: [Giữ hàng, phân bổ & ATP](../1-kho/2010-giu-hang-phan-bo-va-atp.md)
+- **Tồn hiện có và hàng đang giữ**: [Giữ hàng, phân bổ & ATP](../2-kho/2010-giu-hang-phan-bo-va-atp.md)
 - **Nhu cầu độc lập (SO, dự báo)**: [Dự báo & nhu cầu](./1010-du-bao-va-nhu-cau.md), [Tiếp nhận đơn & ATP](../5-ban-hang/2000-tiep-nhan-don-va-atp.md)
 - **Lead time, cỡ lô, tồn an toàn**: [Thông số kế hoạch](./1000-thong-so-ke-hoach.md)
 - **Đề xuất chuyển thành PO**: [Tổng quan Mua hàng](../3-mua-hang/0000-tong-quan-p2p.md), [Đơn mua hàng](../3-mua-hang/2000-don-mua-hang.md)
@@ -345,7 +345,7 @@ WHERE o.Status IN ('PLANNED', 'FIRM')
 - [Dự báo & nhu cầu](./1010-du-bao-va-nhu-cau.md)
 - [Đề xuất mua & sản xuất](./2010-de-xuat-mua-va-san-xuat.md)
 - [Chiến lược kế hoạch thay thế](./2020-chien-luoc-ke-hoach-thay-the.md)
-- [Kho: Giữ hàng, phân bổ & ATP](../1-kho/2010-giu-hang-phan-bo-va-atp.md)
+- [Kho: Giữ hàng, phân bổ & ATP](../2-kho/2010-giu-hang-phan-bo-va-atp.md)
 - [Mua hàng: Đơn mua hàng](../3-mua-hang/2000-don-mua-hang.md)
 
 <div align="center" style={{color: 'var(--ifm-color-primary)'}}>

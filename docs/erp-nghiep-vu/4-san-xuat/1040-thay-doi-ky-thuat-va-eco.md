@@ -66,7 +66,7 @@ Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../6-ke-to
 - **BOM là đối tượng bị thay đổi**: [BOM & định mức](./1010-bom-va-dinh-muc.md)
 - **Routing là đối tượng bị thay đổi**: [Routing & công đoạn](./1020-routing-va-cong-doan.md)
 - **Phiên bản sản xuất sinh ra từ ECO**: [Phiên bản sản xuất & quy mô lô](./1030-phien-ban-san-xuat-va-lo.md)
-- **Tồn kho của phiên bản cũ**: [Kiểm kê & điều chỉnh](../1-kho/3000-kiem-ke-va-dieu-chinh.md)
+- **Tồn kho của phiên bản cũ**: [Kiểm kê & điều chỉnh](../2-kho/3000-kiem-ke-va-dieu-chinh.md)
 - **Ảnh hưởng giá thành**: [Giá thành sản xuất](./2020-gia-thanh-san-xuat.md)
 
 **Rủi ro chính:**

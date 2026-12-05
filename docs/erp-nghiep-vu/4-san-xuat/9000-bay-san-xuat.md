@@ -63,7 +63,7 @@ Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../6-ke-to
 
 - **Đơn vị tính gốc của mã hàng** (bài gốc về UOM): [Nguyên lý quy đổi UOM](../0-nen-tang/3020-nguyen-ly-quy-doi-uom.md)
 - **Cấu trúc BOM và định mức**: [BOM & định mức](./1010-bom-va-dinh-muc.md)
-- **Thuộc tính mã hàng phía kho**: [Item Master & thuộc tính kho](../1-kho/1010-item-master-va-thuoc-tinh-kho.md)
+- **Thuộc tính mã hàng phía kho**: [Item Master & thuộc tính kho](../2-kho/1010-item-master-va-thuoc-tinh-kho.md)
 - **Vòng đời lệnh sản xuất**: [Lệnh sản xuất & WIP](./2000-lenh-san-xuat-va-wip.md)
 - **Phân tích chênh lệch**: [Giá thành sản xuất](./2020-gia-thanh-san-xuat.md)
 

@@ -74,8 +74,8 @@ Bốn điểm cần nhớ khi triển khai:
 
 ## 4. Điểm chạm & rủi ro
 
-- **Giao dịch kho nhập hàng trả về**: [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
-- **Cấu trúc kho biệt trữ và khu chờ kiểm**: [Cấu trúc kho & vị trí](../1-kho/1000-cau-truc-kho-va-vi-tri.md)
+- **Giao dịch kho nhập hàng trả về**: [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- **Cấu trúc kho biệt trữ và khu chờ kiểm**: [Cấu trúc kho & vị trí](../2-kho/1000-cau-truc-kho-va-vi-tri.md)
 - **Credit memo và giảm trừ công nợ**: [AR - Nguyên lý & tài khoản](../6-ke-toan/cong-no/2000-ar-nguyen-ly-va-tai-khoan.md)
 - **Hóa đơn gốc làm căn cứ hoàn tiền**: [Giao hàng & xuất kho](./2010-giao-hang-va-xuat-kho.md)
 - **Đơn đổi hàng**: [Tiếp nhận đơn & ATP](./2000-tiep-nhan-don-va-atp.md)
@@ -242,7 +242,7 @@ ORDER BY Days_Open DESC;
 - [Giao hàng & xuất kho](./2010-giao-hang-va-xuat-kho.md)
 - [Mô hình bán đặc thù](./2030-mo-hinh-ban-dac-thu.md)
 - [AR - Nguyên lý & tài khoản](../6-ke-toan/cong-no/2000-ar-nguyen-ly-va-tai-khoan.md)
-- [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- [Giao dịch nhập, xuất & chuyển](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
 
 <div align="center" style={{color: 'var(--ifm-color-primary)'}}>
   <strong>Chúc các bạn thành công và vui vẻ!</strong>

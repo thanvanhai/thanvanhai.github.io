@@ -69,10 +69,10 @@ Mọi doanh nghiệp chạy cùng một vòng, chỉ khác nhau ở chỗ có **
 ```mermaid
 flowchart LR
     ND["0. Nền tảng<br/>dữ liệu nền"] -.-> KHO
-    DEM["Nhu cầu<br/>SO, dự báo"] --> KH["2. Kế hoạch<br/>MRP"]
+    DEM["Nhu cầu<br/>SO, dự báo"] --> KH["1. Kế hoạch<br/>MRP"]
     KH -->|Hàng mua ngoài| MH["3. Mua hàng<br/>P2P"]
     KH -.->|Hàng tự làm<br/>chỉ DN sản xuất| SX["4. Sản xuất"]
-    MH --> KHO[("1. Kho")]
+    MH --> KHO[("2. Kho")]
     SX -.-> KHO
     KHO --> BH["5. Bán hàng<br/>O2C"]
     BH --> KT["6. Kế toán<br/>ghi nhận, khóa sổ"]
@@ -86,14 +86,14 @@ Nét liền là đường đi của **mọi** doanh nghiệp. Nét đứt (khố
 | Loại doanh nghiệp | Chuỗi cần đọc | Bỏ qua |
 |---|---|---|
 | **Sản xuất** | 0 → 1 → 2 → 3 → **4** → 5 → 6 | Không bỏ khối nào |
-| **Thương mại thuần** (mua về bán lại) | 0 → 1 → 2 → 3 → 5 → 6 | **Khối 4 Sản xuất**; ở khối 2 chỉ cần phần tính nhu cầu mua |
-| **Gia công / dịch vụ** | 0 → 1 → 4 (phần gia công) → 5 → 6 | Phần lớn khối 2 và 3 |
+| **Thương mại thuần** (mua về bán lại) | 0 → 1 → 2 → 3 → 5 → 6 | **Khối 4 Sản xuất**; ở khối 1 chỉ cần phần tính nhu cầu mua |
+| **Gia công / dịch vụ** | 0 → 2 → 4 (phần gia công) → 5 → 6 | Phần lớn khối 1 và 3 |
 
 ### Thứ tự đọc cho người mới
 
 1. **Khối 0 Nền tảng:** đọc đủ, một lần.
-2. **Khối 1 Kho:** ít nhất bài tổng quan, vì mọi quy trình đều ghi vào kho.
-3. **Khối 2 Kế hoạch:** điểm bắt đầu của vòng vận hành.
+2. **Khối 1 Kế hoạch:** điểm bắt đầu của vòng vận hành.
+3. **Khối 2 Kho:** ít nhất bài tổng quan, vì mọi quy trình đều ghi vào kho.
 4. **Khối 3 → 4 → 5:** theo đúng chiều hàng đi (bỏ khối 4 nếu là công ty thương mại).
 5. **Khối 6 Kế toán:** nơi ghi nhận kết quả của cả vòng.
 
@@ -102,8 +102,8 @@ Nét liền là đường đi của **mọi** doanh nghiệp. Nét đứt (khố
 | Khối | Loại | Vai trò | Đọc khi nào |
 |---|---|---|---|
 | **[0. Nền tảng](./0-nen-tang/0000-cach-doc-tai-lieu.md)** | Nền | Tổ chức, pháp nhân, dữ liệu nền, chứng từ, kiểm soát, thuật ngữ, UOM | **Đọc trước**, một lần |
-| **[1. Kho](./1-kho/0000-tong-quan-kho.md)** | Nền | Sổ cái vật chất: cấu trúc, giao dịch, giữ hàng, kiểm kê, định giá | Khi cần tra cách ghi nhận hàng vào sổ kho |
-| **[2. Kế hoạch (MRP/MPS)](./2-ke-hoach/0000-tong-quan-ke-hoach.md)** | Quy trình | Bộ não điều phối: dự báo, nhu cầu, nổ BOM, nhu cầu ròng, đề xuất mua / sản xuất | Khi cần hiểu *vì sao* và *khi nào* phát sinh PO, lệnh sản xuất |
+| **[1. Kế hoạch (MRP/MPS)](./1-ke-hoach/0000-tong-quan-ke-hoach.md)** | Quy trình | Bộ não điều phối: dự báo, nhu cầu, nổ BOM, nhu cầu ròng, đề xuất mua / sản xuất | Khi cần hiểu *vì sao* và *khi nào* phát sinh PO, lệnh sản xuất |
+| **[2. Kho](./2-kho/0000-tong-quan-kho.md)** | Nền | Sổ cái vật chất: cấu trúc, giao dịch, giữ hàng, kiểm kê, định giá | Khi cần tra cách ghi nhận hàng vào sổ kho |
 | **[3. Mua hàng](./3-mua-hang/0000-tong-quan-p2p.md)** | Quy trình | Procure-to-Pay: nhu cầu → PO → nhận hàng → khớp hóa đơn | Khi xử lý nghiệp vụ đầu vào |
 | **[4. Sản xuất](./4-san-xuat/0000-tong-quan-san-xuat.md)** | Quy trình, *chỉ DN sản xuất* | Plan-to-Produce: kỹ thuật → thực thi → giá thành | Khi xử lý nghiệp vụ sản xuất |
 | **[5. Bán hàng](./5-ban-hang/0000-tong-quan-o2c.md)** | Quy trình | Order-to-Cash: đơn → giao → hóa đơn → RMA | Khi xử lý nghiệp vụ đầu ra |
@@ -113,7 +113,7 @@ Danh mục chi tiết, cách đọc theo vai trò và bảng tra cứu theo tìn
 
 ## Hai lộ trình tra cứu
 
-**Theo quy trình** — khi bạn đang xử lý một công việc cụ thể: đi từ khối tương ứng ở bảng trên, theo các bài chi tiết 1000 → 9000 bên trong khối. Nếu câu hỏi là *"tại sao hệ thống đề xuất mua / làm thế này?"*, bắt đầu từ khối 2 (Kế hoạch).
+**Theo quy trình** — khi bạn đang xử lý một công việc cụ thể: đi từ khối tương ứng ở bảng trên, theo các bài chi tiết 1000 → 9000 bên trong khối. Nếu câu hỏi là *"tại sao hệ thống đề xuất mua / làm thế này?"*, bắt đầu từ khối 1 (Kế hoạch).
 
 **Theo khái niệm** — khi bạn cần tra một định nghĩa: mỗi khái niệm (tài khoản trung gian, quy đổi UOM, nổ BOM, nhu cầu ròng, khớp lệnh 2/3/4 chiều, quy trình nhận hàng 3 bước, giá vốn, đóng kỳ) có đúng một bài gốc, nêu ở dòng "Xem thêm" của bài liên quan.
 

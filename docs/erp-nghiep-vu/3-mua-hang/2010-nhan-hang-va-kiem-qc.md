@@ -14,7 +14,7 @@ tags: [erp, procurement, receiving, iqc, putaway]
 
 Nhận hàng là điểm giao nhau giữa **giấy tờ (PO)** và **hàng thật**. Đây cũng là nơi phát sinh phần lớn sai lệch tồn kho và sai lệch công nợ về sau, vì con số ghi nhận tại bước này là căn cứ để kế toán đối soát hóa đơn (xem [5000 - Đối soát hóa đơn & 3-Way Match](./2020-doi-soat-hoa-don-va-3-way-match.md)).
 
-Đây là **bài gốc** của quy trình nhận hàng 3 bước. Cơ chế ghi sổ kho nằm ở [Kho 3000](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md); bản đồ tài khoản nằm ở [Kế toán 1000](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md). Bài này chỉ mô tả sự kiện nghiệp vụ, vai trò và quy tắc kiểm soát.
+Đây là **bài gốc** của quy trình nhận hàng 3 bước. Cơ chế ghi sổ kho nằm ở [Kho 3000](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md); bản đồ tài khoản nằm ở [Kế toán 1000](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md). Bài này chỉ mô tả sự kiện nghiệp vụ, vai trò và quy tắc kiểm soát.
 
 **Thuật ngữ dùng trong bài:** quy trình gồm **Nhận → Kiểm → Nhập kho (cất)**. Oracle EBS gọi lần lượt là Receive / Inspect / Deliver; thuật ngữ này xuất hiện trong phần tham chiếu ERP.
 
@@ -30,7 +30,7 @@ Nhận hàng là điểm giao nhau giữa **giấy tờ (PO)** và **hàng thậ
 4. **Nhận hàng là sự kiện kế toán, không chỉ sự kiện kho.** Khi hàng được ghi nhận, doanh nghiệp phát sinh nghĩa vụ phải trả dù hóa đơn chưa về. Nguyên lý tài khoản trung gian định nghĩa duy nhất tại [Kế toán 1000](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md).
 5. **Không phải mặt hàng nào cũng cần 3 bước.** Chỉ những mặt hàng có yêu cầu kiểm (theo vật tư, nhà cung cấp hoặc rủi ro) mới đi qua khu chờ kiểm. Các mặt hàng còn lại nhận thẳng vào kho. Ép 100% mặt hàng đi 3 bước làm kẹt khu chờ kiểm và nhân đôi thao tác vô ích.
 6. **Không có nhận hàng thì không có đối soát,** nhưng hóa đơn đến trước hàng là chuyện bình thường. Hệ thống phải cho phép "treo" hóa đơn chờ nhận hàng, không được từ chối hẳn.
-7. **Phiếu nhận sai không được sửa trực tiếp.** Sửa bằng giao dịch đảo hoặc điều chỉnh có chứng từ, theo nguyên tắc append-only ở [Kho 3000](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md).
+7. **Phiếu nhận sai không được sửa trực tiếp.** Sửa bằng giao dịch đảo hoặc điều chỉnh có chứng từ, theo nguyên tắc append-only ở [Kho 3000](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md).
 
 ## 1. Luồng vận hành
 
@@ -61,7 +61,7 @@ Hàng không đạt không chỉ có một đường "trả nhà cung cấp":
 - **Nhận không có PO (blind receipt):** chỉ cho phép với nhóm hàng và người có quyền; phiếu nhận phải được gắn PO sau đó, nếu không sẽ không đối soát được.
 - **Nhận theo thông báo giao hàng (ASN):** ASN giúp điền sẵn phiếu nhận, nhưng số lượng ghi sổ vẫn là số thực đếm.
 - **Nhận thiếu và đóng dòng PO:** nhận thiếu có thể chờ giao bù hoặc đóng dòng. Đóng dòng là quyết định của Mua hàng, không phải của Kho.
-- **Lô, hạn dùng, serial, chứng nhận chất lượng (COA):** thu thập ngay tại bước Nhận để không phải đoán lại về sau. Thiết lập theo vật tư xem [Kho 2000](../1-kho/1010-item-master-va-thuoc-tinh-kho.md).
+- **Lô, hạn dùng, serial, chứng nhận chất lượng (COA):** thu thập ngay tại bước Nhận để không phải đoán lại về sau. Thiết lập theo vật tư xem [Kho 2000](../2-kho/1010-item-master-va-thuoc-tinh-kho.md).
 - **Khác đơn vị tính:** đơn vị mua khác đơn vị kho thì quy đổi ngay khi nhận theo [Nền tảng 6000 Nguyên lý quy đổi UOM](../0-nen-tang/3020-nguyen-ly-quy-doi-uom.md); không tự quy đổi bằng tay ở phiếu nhận.
 - **Sửa phiếu nhận sai:** dùng giao dịch đảo hoặc trả hàng (return/correct), không sửa trực tiếp số lượng.
 - **Cắt kỳ (cut-off):** cuối kỳ luôn có hàng đã nhận nhưng chưa kiểm hoặc chưa có hóa đơn. Danh sách này phải được chốt và chuyển cho kế toán, xem [Kế toán 5000](../6-ke-toan/ke-toan-tong-hop/2010-dong-ky-va-doi-soat-so-phu.md).
@@ -111,8 +111,8 @@ Quy tắc chung cho cả hai cấu hình:
 
 ## 4. Điểm chạm & rủi ro
 
-- **Sang giao dịch kho:** bước Nhận là giao dịch nhập `SUPPLIER → khu chờ kiểm`; bước Nhập kho là giao dịch chuyển `khu chờ kiểm → bin chính`. Với mặt hàng không cần kiểm, hai bước gộp thành một giao dịch `SUPPLIER → bin`. Cơ chế ghi sổ xem [Kho 3000](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md); cấu trúc khu vực và bin xem [Kho 1000](../1-kho/1000-cau-truc-kho-va-vi-tri.md).
-- **Sang lô / serial:** thông tin lô, hạn dùng, serial thu thập ở bước Nhận → [Kho 2000](../1-kho/1010-item-master-va-thuoc-tinh-kho.md).
+- **Sang giao dịch kho:** bước Nhận là giao dịch nhập `SUPPLIER → khu chờ kiểm`; bước Nhập kho là giao dịch chuyển `khu chờ kiểm → bin chính`. Với mặt hàng không cần kiểm, hai bước gộp thành một giao dịch `SUPPLIER → bin`. Cơ chế ghi sổ xem [Kho 3000](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md); cấu trúc khu vực và bin xem [Kho 1000](../2-kho/1000-cau-truc-kho-va-vi-tri.md).
+- **Sang lô / serial:** thông tin lô, hạn dùng, serial thu thập ở bước Nhận → [Kho 2000](../2-kho/1010-item-master-va-thuoc-tinh-kho.md).
 - **Sang đối soát hóa đơn:** số lượng dùng để đối soát 3 chiều là số lượng đã **nhập kho** (hoặc đã nhận, tùy cấu hình ở mục 3) và phải thống nhất với bài [5000](./2020-doi-soat-hoa-don-va-3-way-match.md).
 - **Sang AP:** phần hàng đã nhận nhưng chưa có hóa đơn nằm ở tài khoản trung gian → [AP 1000](../6-ke-toan/cong-no/1000-ap-nguyen-ly-va-tai-khoan.md).
 - **Sang sản xuất:** vật tư chỉ khả dụng sau bước Nhập kho → [SX 2000 Lệnh sản xuất & WIP](../4-san-xuat/2000-lenh-san-xuat-va-wip.md).
@@ -222,7 +222,7 @@ HAVING r.Qty_Received - ISNULL(SUM(i.Qty_Invoiced), 0) > 0;
 | 8 | Cho nhập tay số lượng đã nhận trên PO | Mất dấu vết số lượng thực giao | Số lượng đã nhận chỉ do hệ thống cập nhật từ phiếu nhận |
 | 9 | Hàng đặc cách không ghi lý do và lô | Không truy vết được khi lỗi tái diễn | Bắt buộc lý do, người duyệt và lô cho hàng đặc cách |
 | 10 | Nhận không PO không được gắn lại | Hàng nằm trong kho nhưng không đối soát được | Blind receipt phải được gắn PO trong thời hạn quy định, có báo cáo tồn đọng |
-| 11 | Sửa phiếu nhận sai bằng cách ghi đè | Mất audit trail | Dùng giao dịch đảo hoặc trả hàng theo [Kho 3000](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md) |
+| 11 | Sửa phiếu nhận sai bằng cách ghi đè | Mất audit trail | Dùng giao dịch đảo hoặc trả hàng theo [Kho 3000](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md) |
 
 **Checklist trước khi go-live:**
 
@@ -238,9 +238,9 @@ HAVING r.Qty_Received - ISNULL(SUM(i.Qty_Invoiced), 0) > 0;
 
 ## Xem thêm
 
-- [Kho 3000 - Giao dịch nhập, xuất & chuyển kho](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
-- [Kho 1000 - Cấu trúc kho & vị trí](../1-kho/1000-cau-truc-kho-va-vi-tri.md)
-- [Kho 2000 - Item Master & thuộc tính kho](../1-kho/1010-item-master-va-thuoc-tinh-kho.md)
+- [Kho 3000 - Giao dịch nhập, xuất & chuyển kho](../2-kho/2000-giao-dich-nhap-xuat-chuyen.md)
+- [Kho 1000 - Cấu trúc kho & vị trí](../2-kho/1000-cau-truc-kho-va-vi-tri.md)
+- [Kho 2000 - Item Master & thuộc tính kho](../2-kho/1010-item-master-va-thuoc-tinh-kho.md)
 - [Kế toán 1000 - Hạch toán & tài khoản trung gian](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md)
 - [3000 - Đơn mua hàng](./2000-don-mua-hang.md)
 - [5000 - Đối soát hóa đơn & 3-Way Match](./2020-doi-soat-hoa-don-va-3-way-match.md)

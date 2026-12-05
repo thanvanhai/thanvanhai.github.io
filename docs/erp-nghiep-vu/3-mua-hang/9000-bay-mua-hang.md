@@ -62,7 +62,7 @@ Nguyên tắc tài khoản và tất toán ở [Hạch toán & tài khoản trun
 ## 4. Điểm chạm & rủi ro
 
 - **Nguyên lý quy đổi đơn vị tính** — định nghĩa duy nhất về UOM: [Nguyên lý quy đổi UOM](../0-nen-tang/3020-nguyen-ly-quy-doi-uom.md)
-- **Thuộc tính đơn vị tính gốc của mã hàng**: [Item Master & thuộc tính kho](../1-kho/1010-item-master-va-thuoc-tinh-kho.md)
+- **Thuộc tính đơn vị tính gốc của mã hàng**: [Item Master & thuộc tính kho](../2-kho/1010-item-master-va-thuoc-tinh-kho.md)
 - **Số lượng thực nhận để đối chiếu**: [Nhận hàng & kiểm tra chất lượng](./2010-nhan-hang-va-kiem-qc.md)
 - **Khớp lệnh và chống trùng hóa đơn**: [Đối soát hóa đơn & 3-Way Match](./2020-doi-soat-hoa-don-va-3-way-match.md)
 - **Chống trùng nhà cung cấp**: [Danh mục & hợp đồng mua](./1010-danh-muc-va-hop-dong-mua.md)
@@ -212,7 +212,7 @@ ORDER BY Days_Open DESC;
 - [Nguyên lý quy đổi UOM](../0-nen-tang/3020-nguyen-ly-quy-doi-uom.md)
 - [Đối soát hóa đơn & 3-Way Match](./2020-doi-soat-hoa-don-va-3-way-match.md)
 - [Nhận hàng & kiểm tra chất lượng](./2010-nhan-hang-va-kiem-qc.md)
-- [Item Master & thuộc tính kho](../1-kho/1010-item-master-va-thuoc-tinh-kho.md)
+- [Item Master & thuộc tính kho](../2-kho/1010-item-master-va-thuoc-tinh-kho.md)
 
 <div align="center" style={{color: 'var(--ifm-color-primary)'}}>
   <strong>Chúc các bạn thành công và vui vẻ!</strong>
