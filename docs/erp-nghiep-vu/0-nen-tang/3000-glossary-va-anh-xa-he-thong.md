@@ -55,7 +55,7 @@ Thuật ngữ quyết định **tài khoản nào được gọi là gì** trong
 - "PPV" và "IPV" đều là chênh lệch giá nhưng phát sinh ở hai thời điểm khác nhau.
 - "Realized" và "Unrealized" FX là hai loại chênh lệch có thời điểm ghi nhận khác nhau.
 
-Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../5-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md).
+Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md).
 
 ## 4. Điểm chạm & rủi ro
 

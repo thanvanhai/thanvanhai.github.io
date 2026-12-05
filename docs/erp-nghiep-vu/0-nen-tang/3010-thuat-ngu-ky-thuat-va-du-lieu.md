@@ -52,7 +52,7 @@ Trạng thái chứng từ quyết định **khi nào bút toán được ghi**:
 - `POSTED` — đã sinh bút toán, không sửa được.
 - `CANCELLED` / `VOID` — phải đảo bút toán nếu đã ghi.
 
-Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../5-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md).
+Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md).
 
 ## 4. Điểm chạm & rủi ro
 

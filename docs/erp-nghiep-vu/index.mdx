@@ -1,21 +1,35 @@
 ---
 title: ERP Nghiệp vụ
-description: "Kiến thức và kinh nghiệm triển khai nghiệp vụ ERP theo tầng: Nền tảng, Kho, Mua hàng (P2P), Sản xuất, Bán hàng (O2C), Công nợ (AP/AR) và Kế toán chung."
+description: "Bản đồ quy trình ERP: 5 quy trình xương sống (Kế hoạch, Mua hàng, Sản xuất, Bán hàng, Kế toán) trên hai khối nền (Nền tảng, Kho)."
 ---
 
 import DocCardList from '@theme/DocCardList';
 
 # ERP Nghiệp vụ
 
-Tài liệu đi theo **quy trình vận hành thật**, không theo module phần mềm. Mỗi quy trình là một dòng chảy xuyên qua nhiều phân hệ, và **kho nằm ở trung tâm** — mọi giao dịch vật chất đều ghi vào kho, mọi dữ liệu tài chính liên quan đến chi phí, giá vốn và dòng hàng đều bắt nguồn từ kho.
+Tài liệu đi theo **quy trình vận hành thật**, không theo module phần mềm, vì ngoài đời không ai "vận hành module"; người ta vận hành một quy trình đi xuyên nhiều phân hệ.
 
-## Bản đồ dòng vật chất và dòng tiền
+Xương sống gồm **5 quy trình nối tiếp**: **Kế hoạch → Mua hàng → Sản xuất → Bán hàng → Kế toán**, đứng trên hai khối nền là **Nền tảng** (dữ liệu) và **Kho** (sổ cái vật chất). Công ty thương mại thuần không có quy trình Sản xuất, nên bỏ qua khối đó.
+
+## Ba dòng chảy của một ERP
+
+- **Dòng kế hoạch (thông tin):** nhu cầu → MRP → đề xuất mua / đề xuất sản xuất. Đây là *bộ não*, quyết định mua gì, làm gì, bao nhiêu, khi nào.
+- **Dòng vật chất:** mua → kho → sản xuất → kho → giao hàng. Đây là *cơ thể*, và **kho là sổ cái trung tâm**: mọi giao dịch vật chất đều ghi vào kho.
+- **Dòng tiền & hạch toán:** giá trị nhập/xuất của kho đi vào giá vốn, công nợ phải trả (AP) và công nợ phải thu (AR).
+
+Hai trung tâm khép thành một vòng: **MRP là trung tâm của dòng kế hoạch, kho là trung tâm của dòng vật chất**. MRP đọc tồn kho để tính nhu cầu, còn kho thực thi những gì MRP đề xuất.
 
 ```mermaid
-flowchart LR
-    subgraph PHYS["Dòng vật chất"]
+flowchart TB
+    subgraph PLAN["Dòng kế hoạch - quyết định mua gì, làm gì"]
+        SO["Đơn bán (SO)<br/>+ Dự báo + Tồn an toàn"] --> MRP["MRP / MPS<br/>Nổ BOM, trừ tồn kho,<br/>trừ hàng đang về"]
+        BOM["BOM + Routing<br/>+ Lead time"] --> MRP
+    end
+
+    subgraph PHYS["Dòng vật chất - thực thi qua kho"]
         PO["Đơn mua (PO)"] --> K[("KHO<br/>sổ cái vật chất")]
-        K --> WO["Lệnh sản xuất"] --> K
+        K --> WO["Lệnh sản xuất<br/>(chỉ DN sản xuất)"]
+        WO --> K
         K --> SHIP["Giao hàng cho khách"]
     end
 
@@ -25,35 +39,87 @@ flowchart LR
         GL["GL - Giá vốn & tồn kho"]
     end
 
+    MRP -->|Đề xuất mua| PO
+    MRP -->|Đề xuất sản xuất| WO
+    K -.->|Tồn kho hiện có| MRP
+    SHIP -.->|Hoàn thành đơn| SO
+
     K -->|Giá trị nhập / xuất| GL
-    AP -.->|Trả tiền nhà cung cấp| PO
+    PO -.->|Hóa đơn mua| AP
     SHIP -.->|Xuất hóa đơn| AR
-    AR -.->|Thu tiền khách hàng| CASHIN["Cash In"]
     AP -.->|Chi tiền| CASHOUT["Cash Out"]
+    AR -.->|Thu tiền| CASHIN["Cash In"]
 ```
 
-**Diễn giải:** hàng chảy qua kho (P2P → kho → sản xuất → kho → O2C), còn tiền chảy ngược chiều (AP chi ra ở đầu vào, AR thu vào ở đầu ra). Khối kế toán là nơi ghi nhận giá trị của cả hai dòng.
+**Diễn giải:**
 
-## Sáu khối tài liệu
+1. **SO kéo MRP.** Đơn bán, dự báo và tồn kho an toàn tạo ra nhu cầu. MRP trừ tồn hiện có và hàng đang về (PO mở, lệnh SX mở), rồi **nổ BOM** xuống từng tầng nguyên vật liệu.
+2. **MRP đẻ ra PO và lệnh sản xuất.** Hàng mua ngoài thành đề nghị mua, hàng tự làm thành lệnh sản xuất đề xuất. Mua hàng và Sản xuất liên kết với nhau (và với Bán hàng) **qua MRP trước, rồi mới gặp nhau ở kho**.
+3. **Kho thực thi và phản hồi.** Tồn kho thực tế liên tục quay lại cho MRP tính lại. Mũi tên ngược này làm hệ thống "sống".
+4. **Tiền chảy theo hàng.** AP phát sinh ở đầu vào, AR phát sinh ở đầu ra, GL ghi nhận giá trị của cả hai.
 
-| Khối | Vai trò | Đọc khi nào |
+:::note MRP là cơ chế chuẩn, không phải bắt buộc
+Không phải doanh nghiệp nào cũng chạy MRP. Các cách thay thế phổ biến: **điểm đặt hàng lại (reorder point / min-max)**, **mua hoặc sản xuất trực tiếp theo SO (buy-to-order, make-to-order)**, hoặc lập kế hoạch thủ công bằng bảng tính. Khối Kế hoạch mô tả cả cơ chế chuẩn lẫn các lựa chọn thay thế này.
+:::
+
+## Vòng vận hành và thứ tự đọc
+
+Mọi doanh nghiệp chạy cùng một vòng, chỉ khác nhau ở chỗ có **Sản xuất** hay không.
+
+```mermaid
+flowchart LR
+    ND["0. Nền tảng<br/>dữ liệu nền"] -.-> KHO
+    DEM["Nhu cầu<br/>SO, dự báo"] --> KH["2. Kế hoạch<br/>MRP"]
+    KH -->|Hàng mua ngoài| MH["3. Mua hàng<br/>P2P"]
+    KH -.->|Hàng tự làm<br/>chỉ DN sản xuất| SX["4. Sản xuất"]
+    MH --> KHO[("1. Kho")]
+    SX -.-> KHO
+    KHO --> BH["5. Bán hàng<br/>O2C"]
+    BH --> KT["6. Kế toán<br/>ghi nhận, khóa sổ"]
+    BH -->|Hàng bán ra<br/>làm giảm tồn| DEM
+```
+
+Nét liền là đường đi của **mọi** doanh nghiệp. Nét đứt (khối 4 Sản xuất) chỉ có ở **doanh nghiệp sản xuất**.
+
+### Chọn lộ trình theo loại doanh nghiệp
+
+| Loại doanh nghiệp | Chuỗi cần đọc | Bỏ qua |
 |---|---|---|
-| **[0. Nền tảng](./0-nen-tang/0000-cach-doc-tai-lieu.md)** | Tổ chức, pháp nhân, dữ liệu nền, chứng từ, kiểm soát, thuật ngữ, UOM | **Đọc trước**, một lần |
-| **[1. Kho](./1-kho/0000-tong-quan-kho.md)** | Sổ cái vật chất: cấu trúc, giao dịch, giữ hàng, kiểm kê, định giá | Khi cần tra cách ghi nhận hàng vào sổ kho |
-| **[2. Mua hàng](./2-mua-hang/0000-tong-quan-p2p.md)** | Procure-to-Pay: nhu cầu → PO → nhận hàng → khớp hóa đơn | Khi xử lý nghiệp vụ đầu vào |
-| **[3. Sản xuất](./3-san-xuat/0000-tong-quan-san-xuat.md)** | Plan-to-Produce: kỹ thuật → thực thi → giá thành | Khi xử lý nghiệp vụ sản xuất |
-| **[4. Bán hàng](./4-ban-hang/0000-tong-quan-o2c.md)** | Order-to-Cash: đơn → giao → hóa đơn → RMA | Khi xử lý nghiệp vụ đầu ra |
-| **[5. Kế toán](./5-ke-toan/index.mdx)** | Ba nhóm: **công nợ (AP/AR)**, **tổng hợp (GL)**, **thuế & tài sản cố định** | Khi làm công nợ, hạch toán, khóa sổ |
+| **Sản xuất** | 0 → 1 → 2 → 3 → **4** → 5 → 6 | Không bỏ khối nào |
+| **Thương mại thuần** (mua về bán lại) | 0 → 1 → 2 → 3 → 5 → 6 | **Khối 4 Sản xuất**; ở khối 2 chỉ cần phần tính nhu cầu mua |
+| **Gia công / dịch vụ** | 0 → 1 → 4 (phần gia công) → 5 → 6 | Phần lớn khối 2 và 3 |
+
+### Thứ tự đọc cho người mới
+
+1. **Khối 0 Nền tảng:** đọc đủ, một lần.
+2. **Khối 1 Kho:** ít nhất bài tổng quan, vì mọi quy trình đều ghi vào kho.
+3. **Khối 2 Kế hoạch:** điểm bắt đầu của vòng vận hành.
+4. **Khối 3 → 4 → 5:** theo đúng chiều hàng đi (bỏ khối 4 nếu là công ty thương mại).
+5. **Khối 6 Kế toán:** nơi ghi nhận kết quả của cả vòng.
+
+## Bảy khối tài liệu: 5 quy trình trên 2 nền
+
+| Khối | Loại | Vai trò | Đọc khi nào |
+|---|---|---|---|
+| **[0. Nền tảng](./0-nen-tang/0000-cach-doc-tai-lieu.md)** | Nền | Tổ chức, pháp nhân, dữ liệu nền, chứng từ, kiểm soát, thuật ngữ, UOM | **Đọc trước**, một lần |
+| **[1. Kho](./1-kho/0000-tong-quan-kho.md)** | Nền | Sổ cái vật chất: cấu trúc, giao dịch, giữ hàng, kiểm kê, định giá | Khi cần tra cách ghi nhận hàng vào sổ kho |
+| **[2. Kế hoạch (MRP/MPS)](./2-ke-hoach/0000-tong-quan-ke-hoach.md)** | Quy trình | Bộ não điều phối: dự báo, nhu cầu, nổ BOM, nhu cầu ròng, đề xuất mua / sản xuất | Khi cần hiểu *vì sao* và *khi nào* phát sinh PO, lệnh sản xuất |
+| **[3. Mua hàng](./3-mua-hang/0000-tong-quan-p2p.md)** | Quy trình | Procure-to-Pay: nhu cầu → PO → nhận hàng → khớp hóa đơn | Khi xử lý nghiệp vụ đầu vào |
+| **[4. Sản xuất](./4-san-xuat/0000-tong-quan-san-xuat.md)** | Quy trình, *chỉ DN sản xuất* | Plan-to-Produce: kỹ thuật → thực thi → giá thành | Khi xử lý nghiệp vụ sản xuất |
+| **[5. Bán hàng](./5-ban-hang/0000-tong-quan-o2c.md)** | Quy trình | Order-to-Cash: đơn → giao → hóa đơn → RMA | Khi xử lý nghiệp vụ đầu ra |
+| **[6. Kế toán](./6-ke-toan/index.mdx)** | Quy trình | Record-to-Report: **công nợ (AP/AR)**, **tổng hợp (GL)**, **thuế & tài sản cố định** | Khi làm công nợ, hạch toán, khóa sổ |
+
+Danh mục chi tiết, cách đọc theo vai trò và bảng tra cứu theo tình huống nằm ở [Cách đọc tài liệu](./0-nen-tang/0000-cach-doc-tai-lieu.md).
 
 ## Hai lộ trình tra cứu
 
-**Theo quy trình** — khi bạn đang xử lý một công việc cụ thể: đi từ khối tương ứng ở bảng trên, theo các bài chi tiết 1000 → 9000 bên trong khối.
+**Theo quy trình** — khi bạn đang xử lý một công việc cụ thể: đi từ khối tương ứng ở bảng trên, theo các bài chi tiết 1000 → 9000 bên trong khối. Nếu câu hỏi là *"tại sao hệ thống đề xuất mua / làm thế này?"*, bắt đầu từ khối 2 (Kế hoạch).
 
-**Theo khái niệm** — khi bạn cần tra một định nghĩa: mỗi khái niệm (tài khoản trung gian, quy đổi UOM, khớp lệnh 2/3/4 chiều, quy trình nhận hàng 3 bước, giá vốn, đóng kỳ) có đúng một bài gốc, nêu ở dòng "Xem thêm" của bài liên quan.
+**Theo khái niệm** — khi bạn cần tra một định nghĩa: mỗi khái niệm (tài khoản trung gian, quy đổi UOM, nổ BOM, nhu cầu ròng, khớp lệnh 2/3/4 chiều, quy trình nhận hàng 3 bước, giá vốn, đóng kỳ) có đúng một bài gốc, nêu ở dòng "Xem thêm" của bài liên quan.
 
 ## Cấu trúc một bài
 
-Mỗi bài chi tiết đi theo cùng một khung: **0. Nguyên lý** (áp dụng mọi ERP) → **1. Luồng vận hành** → **2. Ai làm gì ở module nào** → **3. Hạch toán** → **4. Điểm chạm & rủi ro** → **5. Triển khai tham chiếu ERP** (SAP, Oracle EBS, Epicor, Odoo) → **6. Bẫy thực chiến & Checklist**. Mỗi bài được thiết kế độc lập; bạn có thể tra cứu trực tiếp mà không bắt buộc phải đọc tuần tự từ đầu.
+Mỗi bài chi tiết đi theo cùng một khung: **0. Nguyên lý** (áp dụng mọi ERP) → **1. Luồng vận hành** → **2. Ai làm gì ở module nào** → **3. Hạch toán** → **4. Điểm chạm & rủi ro** → **5. Triển khai tham chiếu ERP** (SAP, Oracle EBS, Epicor, Odoo) → **6. Bẫy thực chiến & Checklist**. Mỗi bài được thiết kế độc lập; bạn có thể tra cứu trực tiếp mà không bắt buộc đọc tuần tự từ đầu.
 
 <DocCardList />
 

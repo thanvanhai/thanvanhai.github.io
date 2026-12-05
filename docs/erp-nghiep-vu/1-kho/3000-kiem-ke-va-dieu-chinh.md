@@ -100,7 +100,7 @@ Bốn điểm quan trọng trong sơ đồ:
 
 ## 3. Hạch toán
 
-Điều chỉnh chênh lệch kiểm kê là nghiệp vụ tài chính thật, có ảnh hưởng lợi nhuận. Cách hạch toán được định nghĩa duy nhất tại [Hạch toán & tài khoản trung gian](../5-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md) (bút toán điều chỉnh kiểm kê) và [Đóng kỳ & đối soát sổ phụ](../5-ke-toan/ke-toan-tong-hop/2010-dong-ky-va-doi-soat-so-phu.md) (xử lý khoản chờ). Tóm tắt từ góc nhìn của kho:
+Điều chỉnh chênh lệch kiểm kê là nghiệp vụ tài chính thật, có ảnh hưởng lợi nhuận. Cách hạch toán được định nghĩa duy nhất tại [Hạch toán & tài khoản trung gian](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md) (bút toán điều chỉnh kiểm kê) và [Đóng kỳ & đối soát sổ phụ](../6-ke-toan/ke-toan-tong-hop/2010-dong-ky-va-doi-soat-so-phu.md) (xử lý khoản chờ). Tóm tắt từ góc nhìn của kho:
 
 1. **Khi điều chỉnh được duyệt**, giao dịch điều chỉnh kho sinh bút toán: thiếu thì ghi giảm tồn kho đối ứng khoản **thiếu chờ xử lý**; thừa thì ghi tăng tồn kho đối ứng khoản **thừa chờ xử lý**. Số lượng tồn kho đúng ngay từ lúc này.
 2. **Khoản chờ xử lý** được tất toán khi có kết luận điều tra: hao hụt trong định mức, do cá nhân hoặc đơn vị chịu trách nhiệm, hàng thừa chờ xác định chủ sở hữu, hay lỗi ghi nhận đã được sửa bằng chứng từ muộn. Việc chọn tài khoản chi phí, thu nhập hoặc phải thu, và cách xử lý thuế liên quan, theo chính sách đã được kế toán trưởng duyệt và quy định hiện hành; bài này không quy định cụ thể.
@@ -117,8 +117,8 @@ Bốn điểm cần nhớ khi triển khai:
 
 - **Điều chỉnh là giao dịch kho**: cơ chế ghi sổ, tính bất biến và giao dịch đảo ở [Giao dịch nhập, xuất & chuyển](./2000-giao-dich-nhap-xuat-chuyen.md)
 - **Giữ hàng không ảnh hưởng số đếm vật lý**: đếm tồn vật lý và so với số đóng băng vật lý; lượng đã giữ chỉ dùng để xác định đơn nào bị ảnh hưởng khi có điều chỉnh giảm → [Giữ hàng, phân bổ & ATP](./2010-giu-hang-phan-bo-va-atp.md)
-- **Chênh lệch kiểm kê ảnh hưởng giá vốn kỳ**: [Giá vốn & định giá tồn kho](../5-ke-toan/ke-toan-tong-hop/1010-gia-von-va-dinh-gia-ton-kho.md)
-- **Điều chỉnh phải hoàn tất trước khi khóa sổ**: [Đóng kỳ & đối soát sổ phụ](../5-ke-toan/ke-toan-tong-hop/2010-dong-ky-va-doi-soat-so-phu.md)
+- **Chênh lệch kiểm kê ảnh hưởng giá vốn kỳ**: [Giá vốn & định giá tồn kho](../6-ke-toan/ke-toan-tong-hop/1010-gia-von-va-dinh-gia-ton-kho.md)
+- **Điều chỉnh phải hoàn tất trước khi khóa sổ**: [Đóng kỳ & đối soát sổ phụ](../6-ke-toan/ke-toan-tong-hop/2010-dong-ky-va-doi-soat-so-phu.md)
 - **Truy vết lô/serial khi đếm**: [Item Master & thuộc tính kho](./1010-item-master-va-thuoc-tinh-kho.md)
 - **Vị trí và loại vị trí cần đếm** (kể cả khu chờ kiểm, khu biệt trữ, hàng ký gửi): [Cấu trúc kho & vị trí](./1000-cau-truc-kho-va-vi-tri.md)
 
@@ -642,7 +642,7 @@ ORDER BY Age_Hours DESC;
 - [ ] Điều chỉnh chỉ được ghi từ phiếu kiểm kê đã duyệt, không nhập tay.
 - [ ] Có nghiệp vụ điều chỉnh đổi mã và báo cáo lệch đối xứng.
 - [ ] Không ghi điều chỉnh vào kỳ đã khóa (đã test).
-- [ ] Giá trị chênh lệch đi qua tài khoản thiếu/thừa chờ xử lý, có quy trình tất toán khoản chờ theo [Đóng kỳ & đối soát sổ phụ](../5-ke-toan/ke-toan-tong-hop/2010-dong-ky-va-doi-soat-so-phu.md).
+- [ ] Giá trị chênh lệch đi qua tài khoản thiếu/thừa chờ xử lý, có quy trình tất toán khoản chờ theo [Đóng kỳ & đối soát sổ phụ](../6-ke-toan/ke-toan-tong-hop/2010-dong-ky-va-doi-soat-so-phu.md).
 - [ ] Báo cáo "chênh lệch theo lý do" và "mặt hàng chênh lệch lặp lại" chạy được.
 - [ ] Đã test luồng: đóng băng → đếm → đếm lại → điều tra → duyệt → ghi nhận → bút toán sổ cái.
 - [ ] Đã test ca có xuất hàng trong lúc đếm: chênh lệch tính ra bằng 0 khi số đếm khớp thực tế.
@@ -657,7 +657,7 @@ ORDER BY Age_Hours DESC;
 - [Giao dịch nhập, xuất & chuyển](./2000-giao-dich-nhap-xuat-chuyen.md)
 - [Giữ hàng, phân bổ & ATP](./2010-giu-hang-phan-bo-va-atp.md)
 - [Định giá & báo cáo kho](./3010-dinh-gia-va-bao-cao-kho.md)
-- [Đóng kỳ & đối soát sổ phụ](../5-ke-toan/ke-toan-tong-hop/2010-dong-ky-va-doi-soat-so-phu.md)
+- [Đóng kỳ & đối soát sổ phụ](../6-ke-toan/ke-toan-tong-hop/2010-dong-ky-va-doi-soat-so-phu.md)
 
 <div align="center" style={{color: 'var(--ifm-color-primary)'}}>
   <strong>Chúc các bạn thành công và vui vẻ!</strong>

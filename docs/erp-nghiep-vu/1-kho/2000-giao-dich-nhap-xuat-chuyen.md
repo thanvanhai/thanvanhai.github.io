@@ -12,7 +12,7 @@ tags: [erp, inventory, transaction, movement, logical-transaction]
 
 # Giao dịch nhập, xuất & chuyển kho
 
-Đây là **bài gốc** về giao dịch kho. Mọi bài khác — [Nhận hàng](../2-mua-hang/2010-nhan-hang-va-kiem-qc.md), [Giao hàng](../4-ban-hang/2010-giao-hang-va-xuat-kho.md), [Lệnh sản xuất](../3-san-xuat/2000-lenh-san-xuat-va-wip.md), [Kiểm kê](./3000-kiem-ke-va-dieu-chinh.md) — chỉ mô tả **sự kiện nghiệp vụ dẫn tới** giao dịch. Cơ chế ghi sổ được định nghĩa duy nhất ở đây.
+Đây là **bài gốc** về giao dịch kho. Mọi bài khác — [Nhận hàng](../3-mua-hang/2010-nhan-hang-va-kiem-qc.md), [Giao hàng](../5-ban-hang/2010-giao-hang-va-xuat-kho.md), [Lệnh sản xuất](../4-san-xuat/2000-lenh-san-xuat-va-wip.md), [Kiểm kê](./3000-kiem-ke-va-dieu-chinh.md) — chỉ mô tả **sự kiện nghiệp vụ dẫn tới** giao dịch. Cơ chế ghi sổ được định nghĩa duy nhất ở đây.
 
 ---
 
@@ -119,7 +119,7 @@ Quy tắc: module nguồn **tạo sự kiện / chứng từ nguồn**; dịch v
 
 ## 3. Hạch toán
 
-Bài này **không định nghĩa lại tài khoản**. Bản đồ tài khoản trung gian, tài khoản kho, chênh lệch giá và nguyên tắc tất toán nằm duy nhất tại [1000 Hạch toán & tài khoản trung gian](../5-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md). Phần dưới chỉ trả lời câu hỏi của người làm kho: **giao dịch nào sinh bút toán, giao dịch nào không.**
+Bài này **không định nghĩa lại tài khoản**. Bản đồ tài khoản trung gian, tài khoản kho, chênh lệch giá và nguyên tắc tất toán nằm duy nhất tại [1000 Hạch toán & tài khoản trung gian](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md). Phần dưới chỉ trả lời câu hỏi của người làm kho: **giao dịch nào sinh bút toán, giao dịch nào không.**
 
 | Giao dịch | Sinh bút toán? | Ghi chú |
 |---|---|---|
@@ -132,7 +132,7 @@ Bài này **không định nghĩa lại tài khoản**. Bản đồ tài khoản
 | Chuyển kho **khác tài khoản tồn kho** (ví dụ kho NVL sang kho thành phẩm tách tài khoản) | Có | Chuyển giá trị giữa hai tài khoản |
 | Chuyển kho có **hàng đang vận chuyển (in-transit)** | Có | Ghi qua tài khoản hàng đang đi đường cho tới khi nhận |
 | Giao dịch ảo (drop-ship) | **Không sinh bút toán tồn kho** | Bút toán tài khoản trung gian và giá vốn vẫn phát sinh theo luồng nghiệp vụ của mua/bán |
-| Nhập từ PO (bước Nhận) | **Tùy cấu hình** | Có bút toán nếu ghi nhận khi nhận; không có nếu ghi nhận khi nhập kho. Xem [Nhận hàng & kiểm tra chất lượng](../2-mua-hang/2010-nhan-hang-va-kiem-qc.md) |
+| Nhập từ PO (bước Nhận) | **Tùy cấu hình** | Có bút toán nếu ghi nhận khi nhận; không có nếu ghi nhận khi nhập kho. Xem [Nhận hàng & kiểm tra chất lượng](../3-mua-hang/2010-nhan-hang-va-kiem-qc.md) |
 | Chuyển từ khu chờ kiểm sang bin chính | **Tùy cấu hình** | Có bút toán chuyển từ tài khoản hàng chờ kiểm sang tồn kho, hoặc bút toán đầy đủ, tùy cấu hình ghi nhận |
 | Huỷ / phế | Có, **sau khi duyệt** | Ghi chi phí hàng huỷ, không đẩy thẳng sang sổ cái |
 
@@ -144,13 +144,13 @@ Ba điều kho cần nhớ:
 
 ## 4. Điểm chạm & rủi ro
 
-- **Nhận hàng từ PO** → [4000 Nhận hàng & kiểm tra chất lượng](../2-mua-hang/2010-nhan-hang-va-kiem-qc.md)
-- **Khớp hóa đơn AP** → [5000 Đối soát hóa đơn & 3-Way Match](../2-mua-hang/2020-doi-soat-hoa-don-va-3-way-match.md)
-- **Cấp liệu và nhập thành phẩm** → [SX 2000 Lệnh sản xuất & WIP](../3-san-xuat/2000-lenh-san-xuat-va-wip.md)
-- **Xuất cho bán và POD** → [BH 3000 Giao hàng & xuất kho](../4-ban-hang/2010-giao-hang-va-xuat-kho.md)
+- **Nhận hàng từ PO** → [4000 Nhận hàng & kiểm tra chất lượng](../3-mua-hang/2010-nhan-hang-va-kiem-qc.md)
+- **Khớp hóa đơn AP** → [5000 Đối soát hóa đơn & 3-Way Match](../3-mua-hang/2020-doi-soat-hoa-don-va-3-way-match.md)
+- **Cấp liệu và nhập thành phẩm** → [SX 2000 Lệnh sản xuất & WIP](../4-san-xuat/2000-lenh-san-xuat-va-wip.md)
+- **Xuất cho bán và POD** → [BH 3000 Giao hàng & xuất kho](../5-ban-hang/2010-giao-hang-va-xuat-kho.md)
 - **Kiểm kê và âm kho** → [5000 Kiểm kê & điều chỉnh](./3000-kiem-ke-va-dieu-chinh.md)
 - **Chuyển giá trị sang sổ cái** → [6000 Định giá & báo cáo kho](./3010-dinh-gia-va-bao-cao-kho.md)
-- **Drop-ship:** [PO 6000 Mô hình mua đặc thù](../2-mua-hang/2030-mo-hinh-mua-dac-thu.md) và [BH 5000 Mô hình bán đặc thù](../4-ban-hang/2030-mo-hinh-ban-dac-thu.md)
+- **Drop-ship:** [PO 6000 Mô hình mua đặc thù](../3-mua-hang/2030-mo-hinh-mua-dac-thu.md) và [BH 5000 Mô hình bán đặc thù](../5-ban-hang/2030-mo-hinh-ban-dac-thu.md)
 - **Quy đổi UOM:** [Nền tảng 6000 Nguyên lý quy đổi UOM](../0-nen-tang/3020-nguyen-ly-quy-doi-uom.md)
 
 **Rủi ro chính:** (1) cho sửa hoặc xóa giao dịch → mất audit trail; (2) giao dịch nhập thiếu giá trị → kho và GL lệch; (3) giao dịch ảo không cờ → On-hand bị thổi phồng, MRP đề xuất mua sai; (4) chuyển kho sinh hoặc không sinh bút toán sai quy tắc → sai bản chất chi phí; (5) module khác ghi thẳng vào bảng giao dịch → bỏ qua kiểm soát.
@@ -403,7 +403,7 @@ Truy vấn này yêu cầu `Inventory_Balance` lưu cả vị trí ảo (số d�
 - [0000 Tổng quan Kho](./0000-tong-quan-kho.md)
 - [1000 Cấu trúc kho & vị trí](./1000-cau-truc-kho-va-vi-tri.md)
 - [2000 Item Master & thuộc tính kho](./1010-item-master-va-thuoc-tinh-kho.md)
-- [Mua hàng 4000 - Nhận hàng & kiểm tra chất lượng](../2-mua-hang/2010-nhan-hang-va-kiem-qc.md)
+- [Mua hàng 4000 - Nhận hàng & kiểm tra chất lượng](../3-mua-hang/2010-nhan-hang-va-kiem-qc.md)
 - [4000 Giữ hàng, phân bổ & ATP](./2010-giu-hang-phan-bo-va-atp.md)
 - [5000 Kiểm kê & điều chỉnh](./3000-kiem-ke-va-dieu-chinh.md)
 - [6000 Định giá & báo cáo kho](./3010-dinh-gia-va-bao-cao-kho.md)

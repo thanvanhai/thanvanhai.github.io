@@ -57,14 +57,14 @@ Chứng từ là căn cứ của bút toán: khi một chứng từ được ghi
 - Bút toán không có chứng từ gốc và không thuộc loại thủ công được phê duyệt là lỗi kiểm soát.
 - Bút toán sinh từ chứng từ sai phải được đảo bằng chứng từ điều chỉnh, không sửa tay.
 
-Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../5-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md).
+Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md).
 
 ## 4. Điểm chạm & rủi ro
 
-- **Đối soát 3 chiều trong mua hàng**: [Đối soát hóa đơn & 3-Way Match](../2-mua-hang/2020-doi-soat-hoa-don-va-3-way-match.md)
-- **Hạch toán tài khoản trung gian**: [Hạch toán & tài khoản trung gian](../5-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md)
+- **Đối soát 3 chiều trong mua hàng**: [Đối soát hóa đơn & 3-Way Match](../3-mua-hang/2020-doi-soat-hoa-don-va-3-way-match.md)
+- **Hạch toán tài khoản trung gian**: [Hạch toán & tài khoản trung gian](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md)
 - **Giao dịch kho do chứng từ sinh ra**: [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
-- **Đóng kỳ và đối soát sổ phụ**: [Đóng kỳ & đối soát sổ phụ](../5-ke-toan/ke-toan-tong-hop/2010-dong-ky-va-doi-soat-so-phu.md)
+- **Đóng kỳ và đối soát sổ phụ**: [Đóng kỳ & đối soát sổ phụ](../6-ke-toan/ke-toan-tong-hop/2010-dong-ky-va-doi-soat-so-phu.md)
 - **Phân tách nhiệm vụ**: [Kiểm soát nội bộ & phân tách nhiệm vụ](./2010-kiem-soat-noi-bo-va-phan-tach-nhiem-vu.md)
 
 **Rủi ro chính:**
@@ -218,9 +218,9 @@ ORDER BY rh.ReceiptDate DESC;
 ## Xem thêm
 
 - [Cách đọc tài liệu](./0000-cach-doc-tai-lieu.md)
-- [Đối soát hóa đơn & 3-Way Match](../2-mua-hang/2020-doi-soat-hoa-don-va-3-way-match.md)
+- [Đối soát hóa đơn & 3-Way Match](../3-mua-hang/2020-doi-soat-hoa-don-va-3-way-match.md)
 - [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
-- [Đóng kỳ & đối soát sổ phụ](../5-ke-toan/ke-toan-tong-hop/2010-dong-ky-va-doi-soat-so-phu.md)
+- [Đóng kỳ & đối soát sổ phụ](../6-ke-toan/ke-toan-tong-hop/2010-dong-ky-va-doi-soat-so-phu.md)
 - [Kiểm soát nội bộ & phân tách nhiệm vụ](./2010-kiem-soat-noi-bo-va-phan-tach-nhiem-vu.md)
 
 <div align="center" style={{color: 'var(--ifm-color-primary)'}}>

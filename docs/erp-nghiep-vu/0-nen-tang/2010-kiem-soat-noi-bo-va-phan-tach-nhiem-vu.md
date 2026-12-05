@@ -59,16 +59,16 @@ Kiểm soát nội bộ không sinh bút toán, nhưng nó bảo đảm bút to�
 - **Phê duyệt theo hạn mức** quyết định bút toán lớn có được ghi sổ hay không.
 - **Phân quyền theo pháp nhân** bảo đảm bút toán vào đúng sổ.
 
-Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../5-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md).
+Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md).
 
 ## 4. Điểm chạm & rủi ro
 
 - **Tổ chức và pháp nhân** (phân quyền theo đơn vị): [Tổ chức & Pháp nhân](./1000-to-chuc-va-phap-nhan.md)
 - **Chứng từ và đối soát**: [Chứng từ & nguyên lý đối soát](./2000-chung-tu-va-nguyen-ly-doi-soat.md)
-- **Duyệt PO theo hạn mức**: [Đơn mua hàng](../2-mua-hang/2000-don-mua-hang.md)
-- **Mở khóa hóa đơn AP**: [AP: Bẫy & kiểm soát](../5-ke-toan/cong-no/9000-ap-bay-va-kiem-soat.md)
-- **Duyệt chi tiền**: [AP: Thanh toán & Cash Out](../5-ke-toan/cong-no/1020-ap-thanh-toan-va-cash-out.md)
-- **Duyệt hạn mức tín dụng**: [Danh mục & chính sách bán](../4-ban-hang/1000-danh-muc-va-chinh-sach-ban.md)
+- **Duyệt PO theo hạn mức**: [Đơn mua hàng](../3-mua-hang/2000-don-mua-hang.md)
+- **Mở khóa hóa đơn AP**: [AP: Bẫy & kiểm soát](../6-ke-toan/cong-no/9000-ap-bay-va-kiem-soat.md)
+- **Duyệt chi tiền**: [AP: Thanh toán & Cash Out](../6-ke-toan/cong-no/1020-ap-thanh-toan-va-cash-out.md)
+- **Duyệt hạn mức tín dụng**: [Danh mục & chính sách bán](../5-ban-hang/1000-danh-muc-va-chinh-sach-ban.md)
 
 **Rủi ro chính:**
 

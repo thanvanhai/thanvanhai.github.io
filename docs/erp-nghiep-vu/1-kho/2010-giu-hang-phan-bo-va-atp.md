@@ -30,7 +30,7 @@ Có hàng trong kho chưa có nghĩa là bán được hàng đó. Một SKU có
 2. **Giữ hàng (reservation) là một cam kết, không phải một giao dịch kho.** Giữ hàng không làm giảm tồn kho vật lý, không sinh bút toán, không tạo giao dịch. Nó chỉ là một "dấu" nói rằng phần tồn này đã có chủ. Hiểu sai điều này là nguồn gốc của gần như mọi lỗi trong bài.
 3. **Giữ hàng phải có hạn và có người chịu trách nhiệm.** Một reservation không bao giờ tự giải phóng sẽ biến thành "giữ hàng ma": hàng còn đó nhưng không ai bán được, và báo cáo tồn kho khả dụng thấp hơn thực tế vô thời hạn.
 4. **ATP trả lời câu hỏi "giao được khi nào", không phải "có bao nhiêu".** ATP phải tính cả hàng đang về, hàng đã đặt mua, hàng đang sản xuất — theo mốc thời gian (công thức ở mục 1). Trả lời "còn 10 cái" khi khách cần giao trong 3 ngày mà 10 cái đó nằm trong lô nhập tháng sau là trả lời sai.
-   **ATP khác CTP:** ATP chỉ dựa trên tồn và nguồn cung **đã có kế hoạch** (PO, lệnh sản xuất đã tạo). CTP (Capable to Promise) đi sâu hơn vào năng lực sản xuất (máy, nhân công, nguyên vật liệu) để trả lời "nếu khởi động sản xuất ngay thì sớm nhất giao ngày nào". CTP thuộc hoạch định năng lực (APS/MRP), **nằm ngoài phạm vi bài này**; xem [Lệnh sản xuất & WIP](../3-san-xuat/2000-lenh-san-xuat-va-wip.md).
+   **ATP khác CTP:** ATP chỉ dựa trên tồn và nguồn cung **đã có kế hoạch** (PO, lệnh sản xuất đã tạo). CTP (Capable to Promise) đi sâu hơn vào năng lực sản xuất (máy, nhân công, nguyên vật liệu) để trả lời "nếu khởi động sản xuất ngay thì sớm nhất giao ngày nào". CTP thuộc hoạch định năng lực (APS/MRP), **nằm ngoài phạm vi bài này**; xem [Lệnh sản xuất & WIP](../4-san-xuat/2000-lenh-san-xuat-va-wip.md).
 5. **Giữ hàng và cấp phát khác nhau ở mức cam kết.**
    - **Giữ hàng (reservation, thường gọi là *soft allocation*):** giữ trên tổng lượng tồn của kho hoặc chi nhánh, chưa gán vào lô, pallet hay ô kệ cụ thể. Nói "dành cho đơn này".
    - **Cấp phát (allocation, thường gọi là *hard allocation*):** khóa chính xác vào số lô, số serial, ô kệ (bin/locator) để in lệnh lấy hàng (pick list). Nói "đã chỉ định chính xác hàng nào".
@@ -124,13 +124,13 @@ Giữ hàng và phân bổ **không phát sinh bút toán**. Chỉ khi hàng th�
 
 Điều này có hệ quả quan trọng cho báo cáo: nếu kế toán chỉ nhìn sổ cái, họ thấy hàng tồn đầy đủ, trong khi thực tế phần lớn đã bị cam kết cho đơn hàng — hàng tồn trên sổ không còn tự do. Báo cáo tồn kho tự do (available inventory) phải lấy từ hệ thống kho, không thể suy ra từ sổ cái.
 
-Toàn bộ bút toán liên quan tới tồn kho và giá vốn được định nghĩa tại [Hạch toán & tài khoản trung gian](../5-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md) và [Giá vốn & định giá tồn kho](../5-ke-toan/ke-toan-tong-hop/1010-gia-von-va-dinh-gia-ton-kho.md).
+Toàn bộ bút toán liên quan tới tồn kho và giá vốn được định nghĩa tại [Hạch toán & tài khoản trung gian](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md) và [Giá vốn & định giá tồn kho](../6-ke-toan/ke-toan-tong-hop/1010-gia-von-va-dinh-gia-ton-kho.md).
 
 ## 4. Điểm chạm & rủi ro
 
-- **Bán hàng xác nhận đơn** → [Tiếp nhận đơn & ATP](../4-ban-hang/2000-tiep-nhan-don-va-atp.md)
-- **Chuẩn bị hàng và xuất kho** → [Giao hàng & xuất kho](../4-ban-hang/2010-giao-hang-va-xuat-kho.md)
-- **Cấp liệu cho lệnh sản xuất** → [Lệnh sản xuất & WIP](../3-san-xuat/2000-lenh-san-xuat-va-wip.md)
+- **Bán hàng xác nhận đơn** → [Tiếp nhận đơn & ATP](../5-ban-hang/2000-tiep-nhan-don-va-atp.md)
+- **Chuẩn bị hàng và xuất kho** → [Giao hàng & xuất kho](../5-ban-hang/2010-giao-hang-va-xuat-kho.md)
+- **Cấp liệu cho lệnh sản xuất** → [Lệnh sản xuất & WIP](../4-san-xuat/2000-lenh-san-xuat-va-wip.md)
 - **Cơ chế ghi giao dịch kho** → [Giao dịch nhập, xuất & chuyển](./2000-giao-dich-nhap-xuat-chuyen.md)
 - **Kiểm kê khi phát hiện tồn thực ít hơn tồn hệ thống** → [Kiểm kê & điều chỉnh](./3000-kiem-ke-va-dieu-chinh.md)
 - **Vị trí khả dụng, khu chờ kiểm, khu biệt trữ** → [Cấu trúc kho & vị trí](./1000-cau-truc-kho-va-vi-tri.md)
@@ -559,8 +559,8 @@ ORDER BY Age_Days DESC;
 - [Item Master & thuộc tính kho](./1010-item-master-va-thuoc-tinh-kho.md)
 - [Giao dịch nhập, xuất & chuyển](./2000-giao-dich-nhap-xuat-chuyen.md)
 - [Kiểm kê & điều chỉnh](./3000-kiem-ke-va-dieu-chinh.md)
-- [Tiếp nhận đơn & ATP](../4-ban-hang/2000-tiep-nhan-don-va-atp.md)
-- [Lệnh sản xuất & WIP](../3-san-xuat/2000-lenh-san-xuat-va-wip.md)
+- [Tiếp nhận đơn & ATP](../5-ban-hang/2000-tiep-nhan-don-va-atp.md)
+- [Lệnh sản xuất & WIP](../4-san-xuat/2000-lenh-san-xuat-va-wip.md)
 
 <div align="center" style={{color: 'var(--ifm-color-primary)'}}>
   <strong>Chúc các bạn thành công và vui vẻ!</strong>

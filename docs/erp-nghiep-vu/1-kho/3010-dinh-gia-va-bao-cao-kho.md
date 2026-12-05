@@ -83,9 +83,9 @@ flowchart LR
 
 Giá trị hàng tồn của kho là **nguồn** cho tài khoản tồn kho trên sổ cái. Toàn bộ bút toán và nguyên tắc đối chiếu được định nghĩa tại:
 
-- [Giá vốn & định giá tồn kho](../5-ke-toan/ke-toan-tong-hop/1010-gia-von-va-dinh-gia-ton-kho.md) — cách tính COGS, xử lý chênh lệch giá, dự phòng giảm giá hàng tồn
-- [Hạch toán & tài khoản trung gian](../5-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md) — tài khoản tài sản, chênh lệch giá mua
-- [Đóng kỳ & đối soát sổ phụ](../5-ke-toan/ke-toan-tong-hop/2010-dong-ky-va-doi-soat-so-phu.md) — quy trình đối chiếu kho và sổ cái cuối kỳ
+- [Giá vốn & định giá tồn kho](../6-ke-toan/ke-toan-tong-hop/1010-gia-von-va-dinh-gia-ton-kho.md) — cách tính COGS, xử lý chênh lệch giá, dự phòng giảm giá hàng tồn
+- [Hạch toán & tài khoản trung gian](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md) — tài khoản tài sản, chênh lệch giá mua
+- [Đóng kỳ & đối soát sổ phụ](../6-ke-toan/ke-toan-tong-hop/2010-dong-ky-va-doi-soat-so-phu.md) — quy trình đối chiếu kho và sổ cái cuối kỳ
 
 Bốn điểm cần nhớ ở tầng kho:
 
@@ -98,10 +98,10 @@ Bốn điểm cần nhớ ở tầng kho:
 
 - **Ghi giá trị giao dịch**: [Giao dịch nhập, xuất & chuyển](./2000-giao-dich-nhap-xuat-chuyen.md)
 - **Điều chỉnh kiểm kê ảnh hưởng giá trị tồn**: [Kiểm kê & điều chỉnh](./3000-kiem-ke-va-dieu-chinh.md)
-- **Giá nhập mua và chi phí thu mua**: [Đơn mua hàng](../2-mua-hang/2000-don-mua-hang.md)
-- **Giá thành sản xuất nhập kho thành phẩm**: [Giá thành sản xuất](../3-san-xuat/2020-gia-thanh-san-xuat.md)
-- **Giá vốn hàng bán khi xuất kho**: [Giao hàng & xuất kho](../4-ban-hang/2010-giao-hang-va-xuat-kho.md)
-- **Giá trị nhập hàng chưa có hóa đơn**: [Hạch toán & tài khoản trung gian](../5-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md)
+- **Giá nhập mua và chi phí thu mua**: [Đơn mua hàng](../3-mua-hang/2000-don-mua-hang.md)
+- **Giá thành sản xuất nhập kho thành phẩm**: [Giá thành sản xuất](../4-san-xuat/2020-gia-thanh-san-xuat.md)
+- **Giá vốn hàng bán khi xuất kho**: [Giao hàng & xuất kho](../5-ban-hang/2010-giao-hang-va-xuat-kho.md)
+- **Giá trị nhập hàng chưa có hóa đơn**: [Hạch toán & tài khoản trung gian](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md)
 
 **Rủi ro chính:**
 
@@ -195,7 +195,7 @@ Ba quy tắc:
 
 1. **Chỉ `INSERT`**, cùng nguyên tắc với `Inventory_Transaction`. Sửa sai bằng một dòng điều chỉnh khác.
 2. **`Value_Delta` mang ngày hạch toán của chính nó**, không mang ngày của giao dịch gốc. Giao dịch xuất ngày 15 có giá chính thức tính cuối tháng thì phần chênh lệch hạch toán vào kỳ chạy tính giá.
-3. Phần chi phí thu mua của hàng đã xuất hết trước khi chi phí về thuộc giá vốn, do kế toán xử lý theo [Giá vốn & định giá tồn kho](../5-ke-toan/ke-toan-tong-hop/1010-gia-von-va-dinh-gia-ton-kho.md).
+3. Phần chi phí thu mua của hàng đã xuất hết trước khi chi phí về thuộc giá vốn, do kế toán xử lý theo [Giá vốn & định giá tồn kho](../6-ke-toan/ke-toan-tong-hop/1010-gia-von-va-dinh-gia-ton-kho.md).
 
 ### C. Truy vấn kiểm soát
 
@@ -448,8 +448,8 @@ ORDER BY days_since_issue DESC;
 - [Tổng quan Kho](./0000-tong-quan-kho.md)
 - [Giao dịch nhập, xuất & chuyển](./2000-giao-dich-nhap-xuat-chuyen.md)
 - [Kiểm kê & điều chỉnh](./3000-kiem-ke-va-dieu-chinh.md)
-- [Giá vốn & định giá tồn kho](../5-ke-toan/ke-toan-tong-hop/1010-gia-von-va-dinh-gia-ton-kho.md)
-- [Đóng kỳ & đối soát sổ phụ](../5-ke-toan/ke-toan-tong-hop/2010-dong-ky-va-doi-soat-so-phu.md)
+- [Giá vốn & định giá tồn kho](../6-ke-toan/ke-toan-tong-hop/1010-gia-von-va-dinh-gia-ton-kho.md)
+- [Đóng kỳ & đối soát sổ phụ](../6-ke-toan/ke-toan-tong-hop/2010-dong-ky-va-doi-soat-so-phu.md)
 
 <div align="center" style={{color: 'var(--ifm-color-primary)'}}>
   <strong>Chúc các bạn thành công và vui vẻ!</strong>

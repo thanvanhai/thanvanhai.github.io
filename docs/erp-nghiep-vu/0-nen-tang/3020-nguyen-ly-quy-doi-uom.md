@@ -56,15 +56,15 @@ $$\text{Giá trị tồn kho} = \text{Số lượng (UOM gốc)} \times \text{Đ
 
 Nếu đơn giá lưu theo đơn vị mua (100 USD/BOX) nhưng số lượng theo đơn vị gốc (1.000 PCS), kết quả sẽ **phồng 100 lần** — đúng bằng hệ số quy đổi.
 
-Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../5-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md).
+Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md).
 
 ## 4. Điểm chạm & rủi ro
 
 - **Thuộc tính UOM gốc của mã hàng**: [Item Master & thuộc tính kho](../1-kho/1010-item-master-va-thuoc-tinh-kho.md)
 - **Giao dịch kho dùng UOM gốc**: [Giao dịch nhập, xuất & chuyển](../1-kho/2000-giao-dich-nhap-xuat-chuyen.md)
-- **Lệch UOM khi mua**: [Bẫy thực chiến mua hàng](../2-mua-hang/9000-bay-mua-hang.md)
-- **Lệch UOM giữa BOM và Item Master**: [Bẫy thực chiến sản xuất](../3-san-xuat/9000-bay-san-xuat.md)
-- **Giá vốn và định giá**: [Giá vốn & định giá tồn kho](../5-ke-toan/ke-toan-tong-hop/1010-gia-von-va-dinh-gia-ton-kho.md)
+- **Lệch UOM khi mua**: [Bẫy thực chiến mua hàng](../3-mua-hang/9000-bay-mua-hang.md)
+- **Lệch UOM giữa BOM và Item Master**: [Bẫy thực chiến sản xuất](../4-san-xuat/9000-bay-san-xuat.md)
+- **Giá vốn và định giá**: [Giá vốn & định giá tồn kho](../6-ke-toan/ke-toan-tong-hop/1010-gia-von-va-dinh-gia-ton-kho.md)
 - **Danh mục nền và tính bất biến**: [Master Data & tính bất biến](./1010-master-data-va-tinh-bat-bien.md)
 
 **Rủi ro chính:**

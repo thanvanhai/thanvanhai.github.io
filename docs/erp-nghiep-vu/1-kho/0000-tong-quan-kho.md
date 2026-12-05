@@ -60,11 +60,11 @@ Hàng vào, hàng ra, hàng đổi chỗ — mỗi lần như vậy là một **
 
 ## Kho liên quan gì tới các phần khác
 
-- **Mua hàng** đặt hàng và theo dõi việc nhận, nhưng con số tồn do kho xác lập: [Nhận hàng & kiểm tra chất lượng](../2-mua-hang/2010-nhan-hang-va-kiem-qc.md)
-- **Chất lượng (QC)** quyết định trạng thái hàng (đạt, không đạt, đặc cách); hàng chờ kiểm và hàng bị loại nằm ở khu riêng và không tính vào tồn khả dụng: [Nhận hàng & kiểm tra chất lượng](../2-mua-hang/2010-nhan-hang-va-kiem-qc.md)
-- **Bán hàng** chốt đơn, nhưng việc trừ tồn và giữ hàng do kho thực hiện: [Giao hàng & xuất kho](../4-ban-hang/2010-giao-hang-va-xuat-kho.md)
-- **Sản xuất** tiêu thụ nguyên vật liệu và tạo ra thành phẩm đều thông qua kho: [Lệnh sản xuất & WIP](../3-san-xuat/2000-lenh-san-xuat-va-wip.md)
-- **Kế toán** nhận giá trị hàng tồn từ kho để ghi giá vốn và tài sản: [Giá vốn & định giá tồn kho](../5-ke-toan/ke-toan-tong-hop/1010-gia-von-va-dinh-gia-ton-kho.md)
+- **Mua hàng** đặt hàng và theo dõi việc nhận, nhưng con số tồn do kho xác lập: [Nhận hàng & kiểm tra chất lượng](../3-mua-hang/2010-nhan-hang-va-kiem-qc.md)
+- **Chất lượng (QC)** quyết định trạng thái hàng (đạt, không đạt, đặc cách); hàng chờ kiểm và hàng bị loại nằm ở khu riêng và không tính vào tồn khả dụng: [Nhận hàng & kiểm tra chất lượng](../3-mua-hang/2010-nhan-hang-va-kiem-qc.md)
+- **Bán hàng** chốt đơn, nhưng việc trừ tồn và giữ hàng do kho thực hiện: [Giao hàng & xuất kho](../5-ban-hang/2010-giao-hang-va-xuat-kho.md)
+- **Sản xuất** tiêu thụ nguyên vật liệu và tạo ra thành phẩm đều thông qua kho: [Lệnh sản xuất & WIP](../4-san-xuat/2000-lenh-san-xuat-va-wip.md)
+- **Kế toán** nhận giá trị hàng tồn từ kho để ghi giá vốn và tài sản: [Giá vốn & định giá tồn kho](../6-ke-toan/ke-toan-tong-hop/1010-gia-von-va-dinh-gia-ton-kho.md)
 
 ## Bắt đầu đọc từ đâu
 

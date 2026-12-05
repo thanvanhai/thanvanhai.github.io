@@ -64,15 +64,15 @@ Dữ liệu nền không sinh bút toán, nhưng quyết định bút toán:
 - **Hồ sơ nhà cung cấp / khách hàng** quyết định tài khoản công nợ và điều khoản thanh toán.
 - **Work center** quyết định đơn giá giờ máy, giờ công.
 
-Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../5-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md).
+Bản đồ tài khoản ở [Hạch toán & tài khoản trung gian](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md).
 
 ## 4. Điểm chạm & rủi ro
 
 - **Thuộc tính kho chi tiết của mặt hàng**: [Item Master & thuộc tính kho](../1-kho/1010-item-master-va-thuoc-tinh-kho.md)
 - **Đơn vị tính và quy đổi**: [Nguyên lý quy đổi UOM](./3020-nguyen-ly-quy-doi-uom.md)
-- **Hồ sơ nhà cung cấp**: [Danh mục & hợp đồng mua](../2-mua-hang/1010-danh-muc-va-hop-dong-mua.md)
-- **Hồ sơ khách hàng**: [Danh mục & chính sách bán](../4-ban-hang/1000-danh-muc-va-chinh-sach-ban.md)
-- **Work center**: [Work Center & năng lực](../3-san-xuat/1000-work-center-va-nang-luc.md)
+- **Hồ sơ nhà cung cấp**: [Danh mục & hợp đồng mua](../3-mua-hang/1010-danh-muc-va-hop-dong-mua.md)
+- **Hồ sơ khách hàng**: [Danh mục & chính sách bán](../5-ban-hang/1000-danh-muc-va-chinh-sach-ban.md)
+- **Work center**: [Work Center & năng lực](../4-san-xuat/1000-work-center-va-nang-luc.md)
 - **Phân quyền và SoD**: [Kiểm soát nội bộ & phân tách nhiệm vụ](./2010-kiem-soat-noi-bo-va-phan-tach-nhiem-vu.md)
 
 **Rủi ro chính:**
@@ -207,7 +207,7 @@ GROUP  BY p.PartNum, p.IUM, pt.UM;
 - [Nguyên lý quy đổi UOM](./3020-nguyen-ly-quy-doi-uom.md)
 - [Kiểm soát nội bộ & phân tách nhiệm vụ](./2010-kiem-soat-noi-bo-va-phan-tach-nhiem-vu.md)
 - [Item Master & thuộc tính kho](../1-kho/1010-item-master-va-thuoc-tinh-kho.md)
-- [Hạch toán & tài khoản trung gian](../5-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md)
+- [Hạch toán & tài khoản trung gian](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md)
 
 <div align="center" style={{color: 'var(--ifm-color-primary)'}}>
   <strong>Chúc các bạn thành công và vui vẻ!</strong>

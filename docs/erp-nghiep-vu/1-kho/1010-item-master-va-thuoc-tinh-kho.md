@@ -101,7 +101,7 @@ Thuộc tính vật tư không sinh bút toán, nhưng chúng quyết định b�
 - **Quản lý theo lô** cho phép truy được giá trị theo từng lô, và nếu chính sách định giá chọn tính theo lô thì giá vốn cũng tách theo lô. Nếu không, giá vốn vẫn theo phương pháp định giá của mã hàng (xem [Định giá & báo cáo kho](./3010-dinh-gia-va-bao-cao-kho.md)).
 - **Quản lý theo serial** quyết định tài sản có định danh riêng hay không — ảnh hưởng tới quản lý tài sản cố định và bảo hành.
 
-Bản đồ tài khoản và nguyên tắc tất toán nằm duy nhất tại [Hạch toán & tài khoản trung gian](../5-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md); phần định giá chi tiết ở [Định giá & báo cáo kho](./3010-dinh-gia-va-bao-cao-kho.md).
+Bản đồ tài khoản và nguyên tắc tất toán nằm duy nhất tại [Hạch toán & tài khoản trung gian](../6-ke-toan/ke-toan-tong-hop/1000-hach-toan-va-tai-khoan-trung-gian.md); phần định giá chi tiết ở [Định giá & báo cáo kho](./3010-dinh-gia-va-bao-cao-kho.md).
 
 ## 4. Điểm chạm & rủi ro
 
