@@ -70,7 +70,7 @@ Xương sống là **5 quy trình nối tiếp** (Kế hoạch → Mua hàng →
 
 ## Mọi thứ nối với nhau thế nào
 
-Hàng đi qua kho, tiền đi ngược chiều qua công nợ, kế toán ghi nhận giá trị của cả hai, và phía trên là **Kế hoạch (MRP)** quyết định mua gì, làm gì. Sơ đồ đầy đủ nằm ở trang [ERP Nghiệp vụ](../index.mdx#ba-dòng-chảy-của-một-erp). Vì một bước nghiệp vụ chỉ có ý nghĩa khi bạn biết nó nối sang đâu, các bài đều có mục "Điểm chạm" để chỉ rõ điều đó.
+Hàng đi qua kho, tiền đi ngược chiều qua công nợ, kế toán ghi nhận giá trị của cả hai, và phía trên là **Kế hoạch (S&OP, MPS, MRP)** quyết định mua gì, làm gì. Sơ đồ đầy đủ nằm ở trang [ERP Nghiệp vụ](../index.mdx). Vì một bước nghiệp vụ chỉ có ý nghĩa khi bạn biết nó nối sang đâu, các bài đều có mục "Điểm chạm" để chỉ rõ điều đó.
 
 ## Tra cứu theo tình huống
 
